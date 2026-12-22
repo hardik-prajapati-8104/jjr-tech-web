@@ -1942,7 +1942,7 @@ select.form-control {
 
 .header-bg-image {
   position: relative;
-  background: url(../images/homepage-three/home-slider-bg.jpg) no-repeat right;
+  background: url(../images/homepage-three/bg.jpg) no-repeat right;
   background-size: cover;
 }
 
@@ -7339,3 +7339,14 @@ select.form-control {
 .home-hero .swiper-pagination-bullet:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 @media (max-width: 991px) { .home-hero .swiper-pagination { text-align: center; } }
 @media (prefers-reduced-motion: reduce) { .home-hero .swiper-slide > .header-content > * { transform: none; transition: none; } }
+
+/* Home hero - mobile shows only the title and buttons */
+@media (max-width: 767px) {
+  .header.home-hero { padding-top: 130px; padding-bottom: 110px; }
+  .home-hero .header-content > p,
+  .home-hero .header-content > ul { display: none; }
+  .home-hero .header-content h2 { margin-bottom: 24px; }
+  .home-hero .header-content .button-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 0; }
+  .home-hero .header-content .button-group .btn { margin: 0; }
+  .home-hero .hero-swiper { padding-bottom: 40px; }
+}
