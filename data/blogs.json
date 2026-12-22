@@ -1,0 +1,434 @@
+[
+    {
+        "category": "Artificial Intelligence",
+        "date": "25 January 2026",
+        "read_time": 5,
+        "title": "Understanding AI & Machine Learning in Modern Business",
+        "excerpt": "How AI and machine learning help businesses automate processes, improve decisions and unlock new opportunities.",
+        "image": "1677442136019-21780ecad995",
+        "fallback": "blog-1.jpg",
+        "intro": "AI and machine learning are now practical business tools. The value comes from applying them to a clear problem.",
+        "sections": [
+            {
+                "heading": "Where it helps first",
+                "text": "Repetitive, data-heavy work such as sorting enquiries, forecasting demand and flagging unusual transactions is a good starting point."
+            },
+            {
+                "heading": "Get your data ready",
+                "text": "Models are only as reliable as their data. Remove duplicates, fill gaps and agree who owns each source."
+            },
+            {
+                "heading": "Start small and measure",
+                "text": "Run one pilot with a clear target, compare it with today's process, then decide whether to expand."
+            }
+        ]
+    },
+    {
+        "category": "AI Innovation",
+        "date": "24 January 2026",
+        "read_time": 4,
+        "title": "How AI Is Transforming the Future of Technology",
+        "excerpt": "How intelligent systems are changing industries through automation, predictive insights and smarter solutions.",
+        "image": "1620712943543-bcc4688e7485",
+        "fallback": "blog-2.jpg",
+        "intro": "AI is moving from a separate tool to a feature inside the software people already use.",
+        "sections": [
+            {
+                "heading": "Smarter everyday software",
+                "text": "Search, summaries and suggestions can save time without changing how a team works."
+            },
+            {
+                "heading": "Predictive insight",
+                "text": "Patterns in past activity can point to likely delays or demand, so teams can act earlier."
+            },
+            {
+                "heading": "Keep people in charge",
+                "text": "Review important outputs, protect private data and make it clear who makes the final decision."
+            }
+        ]
+    },
+    {
+        "category": "Data Analytics",
+        "date": "23 January 2026",
+        "read_time": 6,
+        "title": "The Power of Data Analytics in Business Growth",
+        "excerpt": "How businesses use data to identify trends, understand customers and make informed decisions.",
+        "image": "1551288049-bebda4e38f71",
+        "fallback": "blog-3.jpg",
+        "intro": "Data becomes useful when it answers a question someone needs to act on.",
+        "sections": [
+            {
+                "heading": "Choose the question",
+                "text": "Decide what you want to improve, such as repeat sales or delivery time, before collecting more data."
+            },
+            {
+                "heading": "Bring sources together",
+                "text": "Connecting sales, support and finance records gives a fuller view of each customer."
+            },
+            {
+                "heading": "Turn findings into action",
+                "text": "Assign an owner to each insight and check later whether the change worked."
+            }
+        ]
+    },
+    {
+        "category": "Automation",
+        "date": "22 January 2026",
+        "read_time": 4,
+        "title": "Smart Automation: Improving Business Efficiency",
+        "excerpt": "How intelligent automation reduces repetitive tasks, saves time and improves productivity.",
+        "image": "1485827404703-89b55fcc595e",
+        "fallback": "blog-7.jpg",
+        "intro": "Automation saves the most time when the process is already clear.",
+        "sections": [
+            {
+                "heading": "Pick the right tasks",
+                "text": "Look for frequent, rule-based work such as data entry, reminders and report preparation."
+            },
+            {
+                "heading": "Simplify before automating",
+                "text": "Remove unnecessary steps first, or you only make a poor process run faster."
+            },
+            {
+                "heading": "Plan for exceptions",
+                "text": "Give staff a simple way to step in when something does not fit the rules."
+            }
+        ]
+    },
+    {
+        "category": "Cloud Technology",
+        "date": "21 January 2026",
+        "read_time": 5,
+        "title": "Cloud Computing and the Future of Digital Infrastructure",
+        "excerpt": "How cloud solutions help businesses achieve flexibility, scalability and secure data management.",
+        "image": "1451187580459-43490279c0fa",
+        "fallback": "blog-8.jpg",
+        "intro": "Cloud services let businesses add capacity when needed instead of buying it all in advance.",
+        "sections": [
+            {
+                "heading": "Flexibility",
+                "text": "Resources can grow during busy periods and shrink afterwards."
+            },
+            {
+                "heading": "Security is shared",
+                "text": "The provider protects the platform, while you still manage accounts, access and your data."
+            },
+            {
+                "heading": "Watch the costs",
+                "text": "Review usage monthly and switch off services nobody uses."
+            }
+        ]
+    },
+    {
+        "category": "Future Technology",
+        "date": "20 January 2026",
+        "read_time": 4,
+        "title": "The Rise of Intelligent Technology in Everyday Business",
+        "excerpt": "How emerging technologies are reshaping customer experiences and business operations.",
+        "image": "1518770660439-4636190af475",
+        "fallback": "blog-9.jpg",
+        "intro": "Intelligent technology is becoming part of routine business, from support chats to stock planning.",
+        "sections": [
+            {
+                "heading": "Better customer experiences",
+                "text": "Faster answers and relevant suggestions make services easier to use."
+            },
+            {
+                "heading": "Smoother operations",
+                "text": "Sensors and software can highlight problems before they interrupt work."
+            },
+            {
+                "heading": "Adopt with purpose",
+                "text": "Choose tools that solve a real need and train the people who will use them."
+            }
+        ]
+    },
+    {
+        "category": "Cybersecurity",
+        "date": "19 January 2026",
+        "read_time": 7,
+        "title": "Cybersecurity Best Practices to Protect Your Business",
+        "excerpt": "Essential practices to protect business data, prevent threats and keep your digital environment secure.",
+        "image": "1550751827-4bd374c3f58b",
+        "fallback": "blog-10.jpg",
+        "intro": "Most businesses can lower their risk considerably by getting a few basics right.",
+        "sections": [
+            {
+                "heading": "Protect accounts",
+                "text": "Use unique passwords, multi-factor authentication and remove access when people leave."
+            },
+            {
+                "heading": "Update and back up",
+                "text": "Install security patches promptly and test that your backups can be restored."
+            },
+            {
+                "heading": "Prepare your team",
+                "text": "Teach staff to report suspicious messages and write down who does what in an incident."
+            }
+        ]
+    },
+    {
+        "category": "Software Development",
+        "date": "18 January 2026",
+        "read_time": 5,
+        "title": "Custom Software Development for Growing Businesses",
+        "excerpt": "How tailored software streamlines workflows and supports changing business requirements.",
+        "image": "1498050108023-c5249f4df085",
+        "fallback": "blog-11.jpg",
+        "intro": "Custom software makes sense when ready-made tools force your team into awkward workarounds.",
+        "sections": [
+            {
+                "heading": "Map the workflow",
+                "text": "Write down how work moves today and where time is lost."
+            },
+            {
+                "heading": "Release in stages",
+                "text": "Build the most useful part first and improve it using real feedback."
+            },
+            {
+                "heading": "Plan for support",
+                "text": "Budget for maintenance, documentation and future changes from the start."
+            }
+        ]
+    },
+    {
+        "category": "Mobile Technology",
+        "date": "17 January 2026",
+        "read_time": 4,
+        "title": "Mobile Apps: Connecting Businesses with Customers",
+        "excerpt": "How modern mobile applications improve engagement and create better digital experiences.",
+        "image": "1512941937669-90a1b58e7e9c",
+        "fallback": "blog-12.jpg",
+        "intro": "A mobile app can bring services closer to customers when it offers a reason to return.",
+        "sections": [
+            {
+                "heading": "Know the user",
+                "text": "Focus on the few tasks people most often do while on their phones."
+            },
+            {
+                "heading": "Keep it simple",
+                "text": "Short forms, clear buttons and quick loading matter more than extra features."
+            },
+            {
+                "heading": "Improve after launch",
+                "text": "Use feedback and usage data to decide what to fix or add next."
+            }
+        ]
+    },
+    {
+        "category": "IT Infrastructure",
+        "date": "16 January 2026",
+        "read_time": 6,
+        "title": "Building a Reliable IT Infrastructure for Business Growth",
+        "excerpt": "What to consider when planning servers, networks and backups that can grow with you.",
+        "image": "1558494949-ef010cbdcc31",
+        "fallback": "blog-1.jpg",
+        "intro": "Reliable infrastructure keeps daily work moving and leaves room for growth.",
+        "sections": [
+            {
+                "heading": "Plan capacity",
+                "text": "Estimate how users, data and locations may change over the next few years."
+            },
+            {
+                "heading": "Remove single points of failure",
+                "text": "Backup links, power and copies of data keep essential services available."
+            },
+            {
+                "heading": "Monitor and document",
+                "text": "Alerts and up-to-date records make faults quicker to find and fix."
+            }
+        ]
+    },
+    {
+        "category": "Digital Transformation",
+        "date": "15 January 2026",
+        "read_time": 5,
+        "title": "Digital Transformation: Where Should Your Business Start?",
+        "excerpt": "A practical way to choose the first processes to modernise and measure the results.",
+        "image": "1519389950473-47ba0277781c",
+        "fallback": "blog-2.jpg",
+        "intro": "Digital transformation works best as a series of useful improvements, not one large project.",
+        "sections": [
+            {
+                "heading": "Find the friction",
+                "text": "Ask teams which manual steps, delays or repeated entries cost the most time."
+            },
+            {
+                "heading": "Choose a first project",
+                "text": "Pick something visible, low in risk and easy to measure."
+            },
+            {
+                "heading": "Support the change",
+                "text": "Explain why it matters, train people and listen to their feedback."
+            }
+        ]
+    },
+    {
+        "category": "Web Development",
+        "date": "14 January 2026",
+        "read_time": 4,
+        "title": "What Makes a Business Website Fast and Easy to Use",
+        "excerpt": "Clear structure, lighter pages and responsive design help visitors find what they need.",
+        "image": "1555066931-4365d14bab8c",
+        "fallback": "blog-3.jpg",
+        "intro": "Visitors stay when a website loads quickly and makes the next step obvious.",
+        "sections": [
+            {
+                "heading": "Clear structure",
+                "text": "Use plain menu names and put the most needed information first."
+            },
+            {
+                "heading": "Lighter pages",
+                "text": "Compress images and remove scripts you no longer use."
+            },
+            {
+                "heading": "Works on every screen",
+                "text": "Test forms and navigation on real phones as well as desktops."
+            }
+        ]
+    },
+    {
+        "category": "Business Intelligence",
+        "date": "13 January 2026",
+        "read_time": 5,
+        "title": "Turning Business Dashboards into Better Decisions",
+        "excerpt": "Choose the right measures and present them so your teams can act on them quickly.",
+        "image": "1460925895917-afdab827c52f",
+        "fallback": "blog-7.jpg",
+        "intro": "A good dashboard shows what needs attention at a glance.",
+        "sections": [
+            {
+                "heading": "Select few measures",
+                "text": "Track the numbers that lead to a decision and leave out the rest."
+            },
+            {
+                "heading": "Give context",
+                "text": "Show targets and trends so a figure can be judged, not just read."
+            },
+            {
+                "heading": "Build a habit",
+                "text": "Review the dashboard regularly and record the actions agreed."
+            }
+        ]
+    },
+    {
+        "category": "Data Security",
+        "date": "12 January 2026",
+        "read_time": 4,
+        "title": "Stronger Logins: Why Multi-Factor Authentication Matters",
+        "excerpt": "A simple extra verification step makes stolen passwords far less useful to attackers.",
+        "image": "1563986768609-322da13575f3",
+        "fallback": "blog-8.jpg",
+        "intro": "Passwords can be stolen or guessed, so a second check adds valuable protection.",
+        "sections": [
+            {
+                "heading": "How it works",
+                "text": "After the password, the user confirms sign-in with an app, security key or code."
+            },
+            {
+                "heading": "Where to begin",
+                "text": "Protect email, administrator, banking and remote access accounts first."
+            },
+            {
+                "heading": "Plan recovery",
+                "text": "Set up backup methods so a lost phone does not lock people out."
+            }
+        ]
+    },
+    {
+        "category": "IT Consulting",
+        "date": "11 January 2026",
+        "read_time": 5,
+        "title": "How the Right IT Partner Supports Long-Term Growth",
+        "excerpt": "What good technology guidance looks like, from first assessment to ongoing support.",
+        "image": "1522071820081-009f0129c71c",
+        "fallback": "blog-9.jpg",
+        "intro": "The right IT partner understands your business goals as well as your systems.",
+        "sections": [
+            {
+                "heading": "Start with assessment",
+                "text": "A review of current systems shows the risks and priorities."
+            },
+            {
+                "heading": "Agree expectations",
+                "text": "Define response times, responsibilities and how progress is reported."
+            },
+            {
+                "heading": "Review together",
+                "text": "Regular planning keeps technology spending in line with your needs."
+            }
+        ]
+    },
+    {
+        "category": "UI/UX Design",
+        "date": "10 January 2026",
+        "read_time": 4,
+        "title": "Designing Digital Products Around Real Users",
+        "excerpt": "Research, prototypes and testing help you build features people actually use.",
+        "image": "1531297484001-80022131f5a1",
+        "fallback": "blog-10.jpg",
+        "intro": "Useful products begin with understanding what people are trying to do.",
+        "sections": [
+            {
+                "heading": "Research first",
+                "text": "Talk to users and watch how they complete tasks today."
+            },
+            {
+                "heading": "Prototype early",
+                "text": "Simple clickable screens expose confusion before development starts."
+            },
+            {
+                "heading": "Test and refine",
+                "text": "Watch a few people use the design, fix the problems and test again."
+            }
+        ]
+    },
+    {
+        "category": "Managed Services",
+        "date": "9 January 2026",
+        "read_time": 5,
+        "title": "Proactive Maintenance: Fixing Problems Before They Cost You",
+        "excerpt": "Regular monitoring and updates reduce downtime and unexpected repair work.",
+        "image": "1573164713988-8665fc963095",
+        "fallback": "blog-11.jpg",
+        "intro": "Planned maintenance is easier to manage than an unexpected outage.",
+        "sections": [
+            {
+                "heading": "Monitor continuously",
+                "text": "Track storage, performance and failed backups so warnings are seen early."
+            },
+            {
+                "heading": "Patch on a schedule",
+                "text": "Apply updates at agreed times and check systems afterwards."
+            },
+            {
+                "heading": "Keep an inventory",
+                "text": "Knowing what you own and when support ends helps you budget replacements."
+            }
+        ]
+    },
+    {
+        "category": "Workplace Technology",
+        "date": "8 January 2026",
+        "read_time": 4,
+        "title": "Collaboration Tools That Keep Hybrid Teams Connected",
+        "excerpt": "How shared workspaces and clear communication habits help teams work from anywhere.",
+        "image": "1504384308090-c894fdcc538d",
+        "fallback": "blog-12.jpg",
+        "intro": "Hybrid teams work well when everyone knows where information lives.",
+        "sections": [
+            {
+                "heading": "Choose a small toolset",
+                "text": "One place each for chat, files and tasks avoids confusion."
+            },
+            {
+                "heading": "Set shared habits",
+                "text": "Agree response times and record decisions where absent colleagues can find them."
+            },
+            {
+                "heading": "Secure remote access",
+                "text": "Use managed accounts and multi-factor authentication for every tool."
+            }
+        ]
+    }
+]

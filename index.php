@@ -502,67 +502,61 @@
         <!-- Testimonial-section -->
 
         <!-- News-section -->
-        <section class="news-section pt-100 pb-70 bg-off-white">
+        <?php
+            $insights = array_slice(include 'elements/blogs-data.php', 0, 4); // latest four
+            $e = static function ($v) { return htmlspecialchars($v, ENT_QUOTES, 'UTF-8'); };
+            $photo = static function ($p, $w, $h) use ($e) {
+                return 'src="https://images.unsplash.com/photo-' . $e($p[5]) . "?auto=format&amp;fit=crop&amp;w=$w&amp;h=$h&amp;q=80\""
+                     . " width=\"$w\" height=\"$h\" loading=\"lazy\" alt=\"\" onerror=\"this.onerror=null;this.src='assets/images/blogs/" . $e($p[6]) . "';\"";
+            };
+        ?>
+        <?php if ($insights): $lead = array_shift($insights); ?>
+        <section class="news-section home-insights pt-100 pb-100 bg-off-white">
             <div class="container">
                 <div class="section-title section-title-lg">
-                    <small>Insights & Resources</small>
-                    <h2>Explore the Latest in Technology & Digital Innovation</h2>
-                    <p>Stay informed with expert insights, technology trends, and practical guidance on digital transformation, software development, cloud computing, and emerging technologies.</p>
+                    <small>Insights &amp; Resources</small>
+                    <h2>Practical Ideas for Your Business Technology</h2>
+                    <p>Read our latest articles on AI, data, cloud, security and software.</p>
                 </div>
-                <div class="row justify-content-center" data-aos="fade-up" data-aos-duration="900">
-                    
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="blog-card">
-                            <div class="blog-card-image">
-                                <a href="single-blog.php">
-                                    <img src="assets/images/blogs/blog-1.jpg" alt="blog">
-                                </a>
+
+                <div class="row">
+                    <div class="col-lg-6 pb-30">
+                        <article class="insight-card">
+                            <a class="insight-image" href="<?= blog_url($lead[3]) ?>" tabindex="-1" aria-hidden="true"><img <?= $photo($lead, 900, 585) ?>></a>
+                            <div class="insight-body">
+                                <span class="blog-category"><?= $e($lead[0]) ?></span>
+                                <h3><a href="<?= blog_url($lead[3]) ?>"><?= $e($lead[3]) ?></a></h3>
+                                <p><?= $e($lead[4]) ?></p>
+                                <div class="insight-meta">
+                                    <span><i class="icofont-calendar"></i> <?= $e($lead[1]) ?></span>
+                                    <span><i class="icofont-clock-time"></i> <?= (int) $lead[2] ?> min read</span>
+                                </div>
                             </div>
-                            <div class="blog-card-text">
-                                <div class="blog-category">IT Infrastructure</div>
-                                <span class="ms-3">5 January 2026</span>
-                                <h3>
-                                    <a href="single-blog.php">Building a Reliable IT Infrastructure for Business Growth</a>
-                                    <P>Discover how a secure and scalable IT infrastructure improves operational efficiency, connectivity, and business continuity.</P>
-                                </h3>
-                            </div>
-                        </div>
+                        </article>
                     </div>
 
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="blog-card">
-                            <div class="blog-card-image">
-                                <a href="single-blog.php">
-                                    <img src="assets/images/blogs/blog-2.jpg" alt="blog">
-                                </a>
-                            </div>
-                            <div class="blog-card-text">
-                                <div class="blog-category">Software Development</div>
-                                <span class="ms-2">4 January 2026</span>
-                                <h3><a href="single-blog.php">Why Custom Software Development Matters</a></h3>
-                                <p>Explore how tailored software applications help businesses automate processes, improve productivity, and meet unique operational needs.</p>
-                            </div>
+                    <div class="col-lg-6 pb-30">
+                        <div class="insight-list">
+                            <?php foreach ($insights as $p): ?>
+                            <article class="insight-row">
+                                <img <?= $photo($p, 360, 360) ?>>
+                                <div>
+                                    <span class="blog-category"><?= $e($p[0]) ?></span>
+                                    <h3><a class="stretched-link" href="<?= blog_url($p[3]) ?>"><?= $e($p[3]) ?></a></h3>
+                                    <small><i class="icofont-calendar"></i> <?= $e($p[1]) ?></small>
+                                </div>
+                            </article>
+                            <?php endforeach; ?>
                         </div>
                     </div>
-                    
-                    <div class="col-md-6 col-lg-4 offset-md-3 offset-lg-0 pb-30">
-                        <div class="blog-card">
-                            <div class="blog-card-image">
-                                <a href="single-blog.php">
-                                    <img src="assets/images/blogs/blog-3.jpg" alt="blog">
-                                </a>
-                            </div>
-                            <div class="blog-card-text">
-                                <div class="blog-category">Cloud Technology</div>
-                                <h3><a href="single-blog.php">How Cloud Computing Is Transforming Business Operations</a></h3>
-                                <p>Learn how cloud technology enables flexible infrastructure, secure data access, and scalable business environments.</p>
-                            
-                            </div>
-                        </div>
-                    </div>
+                </div>
+
+                <div class="text-center">
+                    <a class="btn main-btn" href="blogs.php">View All Blogs</a>
                 </div>
             </div>
         </section>
+        <?php endif; ?>
         <!-- News-section -->
 
         <!-- Newsletter-section -->

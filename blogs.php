@@ -10,7 +10,7 @@
                     <h1>Latest News & Blogs</h1>
                     <nav aria-label="breadcrumb">
                         <ol class="breadcrumb">
-                          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                          <li class="breadcrumb-item"><a href="index.php">Home</a></li>
                           <li class="breadcrumb-item active" aria-current="page">Blogs</li>
                         </ol>
                     </nav>
@@ -20,196 +20,69 @@
         <!-- Header -->
 
         <!-- Blog-section -->
-        <section class="blog-section pt-100 pb-100">
+        <?php
+            $posts       = include 'elements/blogs-data.php';
+            $perPage     = 6;
+            $totalPosts  = count($posts);
+            $totalPages  = max(1, (int) ceil($totalPosts / $perPage));
+            $page        = isset($_GET['page']) ? (int) $_GET['page'] : 1;
+            $page        = min(max($page, 1), $totalPages);
+            $first       = ($page - 1) * $perPage;
+            $e           = static function ($v) { return htmlspecialchars($v, ENT_QUOTES, 'UTF-8'); };
+        ?>
+        <section class="blog-section insights-section pt-100 pb-100" id="insights">
             <div class="container">
                 <div class="section-title section-title-lg">
-                    <small>Insights & Updates</small>
-                    <h2>Explore the Latest Technology Trends & Insights</h2>
+                    <small>Insights &amp; Updates</small>
+                    <h2>Explore the Latest Technology Trends &amp; Insights</h2>
                     <p>Stay informed with expert insights, emerging technologies, and practical ideas shaping the digital world. Discover articles that help businesses innovate, adapt, and grow.</p>
                 </div>
-                <div class="row" data-aos="fade-up" data-aos-duration="800">
 
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="blog-card">
-                            <div class="blog-card-image">
-                                <a href="single-blog.html">
-                                    <img src="assets/images/blogs/blog-1.jpg" alt="blog">
-                                </a>
+                <div class="row" id="blogList" data-per-page="<?= $perPage ?>">
+                    <?php foreach ($posts as $i => [$category, $date, $minutes, $title, $excerpt, $photo, $fallback]): ?>
+                    <div class="col-md-6 col-lg-4 pb-30 blog-page-item"<?= ($i < $first || $i >= $first + $perPage) ? ' hidden' : '' ?>>
+                        <article class="insight-card">
+                            <a class="insight-image" href="<?= blog_url($title) ?>" tabindex="-1" aria-hidden="true">
+                                <img src="https://images.unsplash.com/photo-<?= $e($photo) ?>?auto=format&amp;fit=crop&amp;w=800&amp;h=520&amp;q=80"
+                                     onerror="this.onerror=null;this.src='assets/images/blogs/<?= $e($fallback) ?>';"
+                                     alt="" width="800" height="520" loading="lazy">
+                            </a>
+                            <div class="insight-body">
+                                <span class="blog-category"><?= $e($category) ?></span>
+                                <h3><a href="<?= blog_url($title) ?>"><?= $e($title) ?></a></h3>
+                                <p><?= $e($excerpt) ?></p>
+                                <div class="insight-meta">
+                                    <span><i class="icofont-calendar"></i> <?= $e($date) ?></span>
+                                    <span><i class="icofont-clock-time"></i> <?= (int) $minutes ?> min read</span>
+                                </div>
                             </div>
-                            <div class="blog-card-text">
-                                <div class="blog-category">Artificial Intelligence</div>
-                                <span class="ms-3">25 January 2026</span>
-                                <h3><a href="single-blog.html">Understanding AI & Machine Learning in Modern Business</a></h3>
-                                <p>Discover how AI and machine learning help businesses automate processes, improve decisions, and unlock new opportunities.</p>
-                            </div>
-                        </div>
+                        </article>
                     </div>
-
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="blog-card">
-                            <div class="blog-card-image">
-                                <a href="single-blog.html">
-                                    <img src="assets/images/blogs/blog-2.jpg" alt="blog">
-                                </a>
-                            </div>
-                            <div class="blog-card-text">
-                                <div class="blog-category">AI Innovation</div>
-                                <span class="ms-3">24 January 2026</span>
-                                <h3><a href="single-blog.html">How AI Is Transforming the Future of Technology</a></h3>
-                                <p>Explore how intelligent systems are transforming industries through automation, predictive insights, and smarter solutions.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="blog-card">
-                            <div class="blog-card-image">
-                                <a href="single-blog.html">
-                                    <img src="assets/images/blogs/blog-3.jpg" alt="blog">
-                                </a>
-                            </div>
-                            <div class="blog-card-text">
-                                <div class="blog-category">Data Analytics</div>
-                                <span class="ms-3">23 January 2026</span>
-                                <h3><a href="single-blog.html">The Power of Data Analytics in Business Growth</a></h3>
-                                <p>Learn how businesses use data analytics to identify trends, understand customers, and make informed decisions.</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="blog-card">
-                            <div class="blog-card-image">
-                                <a href="single-blog.html">
-                                    <img src="assets/images/blogs/blog-7.jpg" alt="blog">
-                                </a>
-                            </div>
-                            <div class="blog-card-text">
-                                <div class="blog-category">Automation</div>
-                                <span class="ms-3">22 January 2026</span>
-                                <h3><a href="single-blog.html">Smart Automation: Improving Business Efficiency</a></h3>
-                                <p>Discover how intelligent automation reduces repetitive tasks, saves time, and improves operational productivity.</p>
-                               
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="blog-card">
-                            <div class="blog-card-image">
-                                <a href="single-blog.html">
-                                    <img src="assets/images/blogs/blog-8.jpg" alt="blog">
-                                </a>
-                            </div>
-                            <div class="blog-card-text">
-                                <div class="blog-category">Cloud Technology</div>
-                                <span ms-3>21 January 2026</span>
-                                <h3><a href="single-blog.html">Cloud Computing and the Future of Digital Infrastructure</a></h3>
-                                <p>Understand how cloud solutions help businesses achieve flexibility, scalability, and secure data management.</p>
-                               
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="blog-card">
-                            <div class="blog-card-image">
-                                <a href="single-blog.html">
-                                    <img src="assets/images/blogs/blog-9.jpg" alt="blog">
-                                </a>
-                            </div>
-                            <div class="blog-card-text">
-                                <div class="blog-category">Future Technology</div>
-                                <span class="ms-3">20 January 2026</span>
-                                <h3><a href="single-blog.html">The Rise of Intelligent Technology in Everyday Business</a></h3>
-                                <p>Explore how emerging technologies are reshaping customer experiences, business operations, and digital innovation.</p>
-                                
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="blog-card">
-                            <div class="blog-card-image">
-                                <a href="single-blog.html">
-                                    <img src="assets/images/blogs/blog-10.jpg" alt="blog">
-                                </a>
-                            </div>
-                            <div class="blog-card-text">
-                                <div class="blog-category">Cybersecurity</div>
-                                <span class="ms-3">19 January 2026</span>
-                                <h3><a href="single-blog.html">Cybersecurity Best Practices to Protect Your Business</a></h3>
-                                <p>Learn essential security practices to protect business data, prevent cyber threats, and maintain a secure digital environment.</p>
-                                
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="blog-card">
-                            <div class="blog-card-image">
-                                <a href="single-blog.html">
-                                    <img src="assets/images/blogs/blog-11.jpg" alt="blog">
-                                </a>
-                            </div>
-                            <div class="blog-card-text">
-                                <div class="blog-category">Software Development</div>
-                                <span class="ms-3">18 January 2026</span>
-                                <h3><a href="single-blog.html">Custom Software Development for Growing Businesses</a></h3>
-                                <p>Discover how customized software solutions streamline workflows, improve productivity, and support changing business requirements.</p>
-                               
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4 pb-30 offset-md-3 offset-lg-0">
-                        <div class="blog-card">
-                            <div class="blog-card-image">
-                                <a href="single-blog.html">
-                                    <img src="assets/images/blogs/blog-12.jpg" alt="blog">
-                                </a>
-                            </div>
-                            <div class="blog-card-text">
-                                <div class="blog-category">Mobile Technology</div>
-                                <span class="ms-3">17 January 2026</span>
-                                <h3><a href="single-blog.html">Mobile App : Connecting Businesses with Customers</a></h3>
-                                <p>Explore how modern mobile applications enhance customer engagement, simplify services, and create better digital experiences.</p>
-                                
-                            </div>
-                        </div>
-                    </div>
+                    <?php endforeach; ?>
                 </div>
-                <nav class="page-pagination" aria-label="Page Pagination">
-                    <ul class="pagination">
-                        <li class="page-item disabled">
-                            <a class="page-link" href="blogs-without-right-sidebar.html" tabindex="-1" aria-disabled="true">
-                                <i class="flaticon-left-chevron"></i>
-                            </a>
+
+                <p class="insight-count" id="blogCount" aria-live="polite">Showing <?= $first + 1 ?>–<?= min($first + $perPage, $totalPosts) ?> of <?= $totalPosts ?> articles</p>
+
+                <?php if ($totalPages > 1): ?>
+                <nav class="page-pagination" aria-label="Blog pagination">
+                    <ul class="pagination justify-content-center" id="blogPagination">
+                        <li class="page-item<?= $page === 1 ? ' disabled' : '' ?>" data-step="-1">
+                            <a class="page-link" href="blogs.php?page=<?= max(1, $page - 1) ?>" aria-label="Previous page"><i class="icofont-rounded-left"></i></a>
                         </li>
-                        <li class="page-item active">
-                            <a class="page-link" href="blogs-without-right-sidebar.html">1</a>
+                        <?php for ($n = 1; $n <= $totalPages; $n++): ?>
+                        <li class="page-item<?= $n === $page ? ' active' : '' ?>" data-page="<?= $n ?>">
+                            <a class="page-link" href="blogs.php?page=<?= $n ?>" aria-label="Page <?= $n ?>"<?= $n === $page ? ' aria-current="page"' : '' ?>><?= $n ?></a>
                         </li>
-                        <li class="page-item" aria-current="page">
-                            <a class="page-link" href="blogs-without-right-sidebar.html">2</a>
-                        </li>
-                        <li class="page-item">
-                            <a class="page-link" href="blogs-without-right-sidebar.html">3</a>
-                        </li>
-                        <li class="page-item">
-                            <a class="page-link" href="blogs-without-right-sidebar.html">...</a>
-                        </li>
-                        <li class="page-item">
-                            <a class="page-link" href="blogs-without-right-sidebar.html">10</a>
-                        </li>
-                        <li class="page-item">
-                            <a class="page-link" href="blogs-without-right-sidebar.html">
-                                <i class="flaticon-right-chevron"></i>
-                            </a>
+                        <?php endfor; ?>
+                        <li class="page-item<?= $page === $totalPages ? ' disabled' : '' ?>" data-step="1">
+                            <a class="page-link" href="blogs.php?page=<?= min($totalPages, $page + 1) ?>" aria-label="Next page"><i class="icofont-rounded-right"></i></a>
                         </li>
                     </ul>
                 </nav>
+                <?php endif; ?>
             </div>
         </section>
+        <script src="assets/js/blog-pagination.js" defer></script>
         <!-- Blog-section -->
 
         <!-- Newsletter-section -->
