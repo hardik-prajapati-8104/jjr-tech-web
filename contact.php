@@ -41,8 +41,7 @@
                                     </div>
                                 </div>
                                 <div class="contact-info-body">
-                                    <p>214, Queens Road 4th Cross</p>
-                                    <p>New York, 5240</p>
+                                    <a href="https://maps.app.goo.gl/1WuMPniYHKSU42q19" class="text-dark" style="font-size:18px; color: #767676 !important; font-weight: 500; ">Office No. 102-17, Bin Dasmal Building, Al Goze industrial first, Al quoz, Dubai, <br>United Arab Emirates.</a>
                                 </div>
                             </div>
                         </div>
@@ -59,7 +58,7 @@
                                 </div>
                                 <div class="contact-info-body">
                                     <p>
-                                        <a href="tel:00321-654-98">+971 0000000000</a>
+                                        <a href="tel:+971 0000000000">+971 0000000000</a>
                                     </p>
                                     <p>Mon - Fri: 09.00 to 6.00</p>
                                 </div>
@@ -77,9 +76,6 @@
                                     </div>
                                 </div>
                                 <div class="contact-info-body">
-                                    <p>
-                                        <a href="mailto:support@jjrtech.io"><span class="__cf_email__">support@jjrtech.io</span></a>
-                                    </p>
                                     <p>
                                         <a href="mailto:support@jjrtech.io"><span class="__cf_email__">support@jjrtech.io</span></a>
                                     </p>
@@ -101,7 +97,7 @@
                     <div class="row">
                         <div class="col-lg-6">
                             <div class="contact-map contact-form-item">
-                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d387193.305935303!2d-74.25986548248684!3d40.69714941932609!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sbd!4v1611822084496!5m2!1sen!2sbd"></iframe>
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3611.262329336953!2d55.230233276082075!3d25.16061863317994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f72a3d7bfb71b%3A0xe29b398a711df676!2sBin%20Dasmal%20Group%20-%20Al%20Quoz%20Head%20Office!5e0!3m2!1sen!2sin!4v1797934466719!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
                             </div>
                         </div>
                         <div class="col-lg-6">

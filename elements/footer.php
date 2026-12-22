@@ -87,7 +87,7 @@
                                     <div class="footer-address-item">
                                         <div class="footer-address-text">
                                             <h4>Address:</h4>
-                                            <p>214, Queens 4th cross, NY</p>
+                                            <p>Office No. 102-17, Bin Dasmal Building, Al Goze industrial first, Al quoz, Dubai, United Arab Emirates.</p>
                                         </div>
                                     </div>
                                 </div>

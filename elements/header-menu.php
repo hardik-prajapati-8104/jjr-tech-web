@@ -30,12 +30,12 @@
                             <div class="topbar-item topbar-right">
                                 <ul class="topbar-list">
                                     <li>
-                                        <i class="icofont-paper-plane"></i>
-                                        <a href="contact.php">Request For Demo</a>
+                                        <i class="icofont-location-pin"></i>
+                                        <a href="contact.php">Office No. 102-17, Bin Dasmal Building, Al Goze industrial first, Al quoz, Dubai, United Arab Emirates.</a>
                                     </li>
-                                    <li>
+                                    <!-- <li>
                                         JJR TECH – Building Digital Excellence
-                                    </li>
+                                    </li> -->
                                 </ul>
                             </div>
                         </div>
