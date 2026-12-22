@@ -5,23 +5,64 @@
 
       
       <!-- Header -->
-        <header class="header header-bg header-bottom-space header-bg-image">
+        <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+        <script src="assets/js/swiper-bundle.min.js" defer></script>
+        <script src="assets/js/home-hero.js" defer></script>
+        <header class="header header-bg header-bottom-space header-bg-image home-hero">
             <div class="container-fluid p-lg-0 custom-container-fluid">
                 <div class="row m-lg-0 align-items-center">
                     <div class="col-lg-6 p-lg-0">
                         <div class="max-585 ms-lg-auto">
-                            <div class="header-content header-content-white m-0">
-                                <h2 class="text-white">Technology That Powers Innovation & Business Growth</h2>
-                                <p>JJR Tech delivers innovative technology solutions that help businesses streamline operations, unlock new opportunities, and accelerate digital transformation. We combine intelligent technologies, data-driven insights, and modern development practices to turn complex challenges into smarter solutions.</p>
-                                <ul class="text-white fs-6">
-                                    <li>Empowering Businesses Through Smart Technology</li>
-                                    <li>Transforming Ideas Into Intelligent Digital Solutions</li>
-                                    <li>Building Tomorrow With Innovative Technology</li>
-                                </ul>
-                                <div class="button-group button-group-animated">
-                                    <a href="contact.php" class="btn main-btn">Get In Touch</a>
-                                    <a href="services.php" class="btn main-btn main-btn-white">Our Services</a>
+                            <!-- The background stays still; only this content slides -->
+                            <div class="swiper hero-swiper" aria-label="Highlights">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <div class="header-content header-content-white m-0">
+                                            <h2 class="text-white">Technology That Powers Innovation &amp; Business Growth</h2>
+                                            <p>JJR Tech delivers innovative technology solutions that help businesses streamline operations, unlock new opportunities, and accelerate digital transformation. We combine intelligent technologies, data-driven insights, and modern development practices to turn complex challenges into smarter solutions.</p>
+                                            <ul class="text-white fs-6">
+                                            <li>Empowering Businesses Through Smart Technology</li>
+                                            <li>Transforming Ideas Into Intelligent Digital Solutions</li>
+                                            <li>Building Tomorrow With Innovative Technology</li>
+                                            </ul>
+                                            <div class="button-group">
+                                                <a href="contact.php" class="btn main-btn">Get In Touch</a>
+                                                <a href="services.php" class="btn main-btn main-btn-white">Our Services</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="header-content header-content-white m-0">
+                                            <h2 class="text-white">Web &amp; Software Built Around Your Business</h2>
+                                            <p>From company websites to web and mobile applications, we design and develop software that fits the way your teams work and grows with your requirements.</p>
+                                            <ul class="text-white fs-6">
+                                            <li>Custom Websites And Web Applications</li>
+                                            <li>Mobile Apps For Customers And Teams</li>
+                                            <li>Ongoing Maintenance And Support</li>
+                                            </ul>
+                                            <div class="button-group">
+                                                <a href="service-details.php?service=web-software-development" class="btn main-btn">Explore Development</a>
+                                                <a href="contact.php" class="btn main-btn main-btn-white">Request For Demo</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <div class="header-content header-content-white m-0">
+                                            <h2 class="text-white">Reliable Infrastructure, Cloud &amp; Database Solutions</h2>
+                                            <p>Keep your business running with secure networks, well-managed cloud services and dependable databases, planned for performance today and growth tomorrow.</p>
+                                            <ul class="text-white fs-6">
+                                            <li>Network And Server Setup</li>
+                                            <li>Secure Cloud And Data Management</li>
+                                            <li>Backup, Monitoring And Technical Support</li>
+                                            </ul>
+                                            <div class="button-group">
+                                                <a href="service-details.php?service=it-infrastructure-network-solutions" class="btn main-btn">View Solutions</a>
+                                                <a href="contact.php" class="btn main-btn main-btn-white">Talk To Our Team</a>
+                                            </div>
+                                        </div>
+                                    </div>
                                 </div>
+                                <div class="swiper-pagination"></div>
                             </div>
                         </div>
                     </div>
@@ -144,158 +185,39 @@
         <!-- About-section -->
 
         <!-- Service-section -->
-        <section class="service-section pt-100 pb-70">
+        <?php $homeServices = include 'elements/services-data.php'; ?>
+        <?php if ($homeServices): ?>
+        <section class="service-section home-services pt-100 pb-100">
             <div class="container">
                 <div class="section-title section-title-lg">
                     <small>Our Services</small>
                     <h2>Technology Solutions Designed to Drive Business Excellence</h2>
                     <p>We deliver innovative, reliable, and scalable technology solutions that help businesses enhance productivity, simplify operations, and stay ahead in an evolving digital world.</p>
                 </div>
-                <div class="row" data-aos="fade-up" data-aos-duration="900">
 
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="service-card">
-                            <div class="service-card-thumb">
-                                <!-- <i class="flaticon-automation"></i> -->
-                                 <img src="assets/images/service-icon-1.png" alt="">
-                            </div>
-                            <div class="service-card-body">
-                                <h3>IT Infrastructure & Network Solutions</h3>
-                                <p>Reliable IT infrastructure and network solutions for secure, seamless, and efficient business operations.</p>
-                                <a href="service-details.php?service=it-infrastructure-network-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                <div class="swiper services-swiper">
+                    <div class="swiper-wrapper">
+                        <?php foreach ($homeServices as $slug => $service): ?>
+                        <div class="swiper-slide">
+                            <div class="service-card">
+                                <div class="service-card-thumb">
+                                    <img src="assets/images/service-icon-<?= (int) $service['icon'] ?>.png" alt="">
+                                </div>
+                                <div class="service-card-body">
+                                    <h3><?= htmlspecialchars($service['title'], ENT_QUOTES, 'UTF-8') ?></h3>
+                                    <p><?= htmlspecialchars($service['summary'], ENT_QUOTES, 'UTF-8') ?></p>
+                                    <a href="service-details.php?service=<?= rawurlencode($slug) ?>" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                </div>
                             </div>
                         </div>
+                        <?php endforeach; ?>
                     </div>
-
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="service-card">
-                            <div class="service-card-thumb">
-                                <!-- <i class="flaticon-predictive-chart"></i> -->
-                                 <img src="assets/images/service-icon-2.png" alt="">
-                            </div>
-                            <div class="service-card-body">
-                                <h3>Web & Software Development</h3>
-                                <p>Custom websites, web applications, Mobile applications and software solutions tailored to your business requirements.</p>
-                                <a href="service-details.php?service=web-software-development" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="service-card">
-                            <div class="service-card-thumb">
-                                <!-- <i class="flaticon-deep-learning"></i> -->
-                                 <img src="assets/images/service-icon-3.png" alt="">
-                            </div>
-                            <div class="service-card-body">
-                                <h3>Cloud & Database Solutions</h3>
-                                <p>Secure cloud and database solutions built for scalability, reliability, and seamless data management.</p>
-                                <a href="service-details.php?service=cloud-database-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="service-card">
-                            <div class="service-card-thumb">
-                                <!-- <i class="flaticon-data-mining"></i> -->
-                                 <img src="assets/images/service-icon-4.png" alt="">
-                            </div>
-                            <div class="service-card-body">
-                                <h3>Digital Platforms Support</h3>
-                                <p>Integrated digital solutions and reliable technical support for seamless business operations.</p>
-                                <a href="service-details.php?service=digital-platforms-support" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="service-card">
-                            <div class="service-card-thumb">
-                                <!-- <i class="flaticon-diagram"></i> -->
-                                 <img src="assets/images/service-icon-5.png" alt="">
-                            </div>
-                            <div class="service-card-body">
-                                <h3>Cybersecurity Solutions</h3>
-                                <p>Protect business systems and sensitive data with advanced security strategies and threat prevention.</p>
-                                <a href="service-details.php?service=cybersecurity-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="service-card">
-                            <div class="service-card-thumb">
-                                <!-- <i class="flaticon-machine-learning-2"></i> -->
-                                 <img src="assets/images/service-icon-6.png" alt="">
-                            </div>
-                            <div class="service-card-body">
-                                <h3>Mobile App Development</h3>
-                                <p>Develop intuitive and high-performance mobile applications for Android and iOS platforms.</p>
-                                <a href="service-details.php?service=mobile-app-development" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="service-card">
-                            <div class="service-card-thumb">
-                                <!-- <i class="flaticon-machine-learning-2"></i> -->
-                                 <img src="assets/images/service-icon-7.png" alt="">
-                            </div>
-                            <div class="service-card-body">
-                                <h3>AI & Intelligent Automation</h3>
-                                <p>Leverage intelligent technologies to automate workflows and improve business efficiency.</p>
-                                <a href="service-details.php?service=ai-intelligent-automation" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="service-card">
-                            <div class="service-card-thumb">
-                                <!-- <i class="flaticon-machine-learning-2"></i> -->
-                                 <img src="assets/images/service-icon-8.png" alt="">
-                            </div>
-                            <div class="service-card-body">
-                                <h3>E-Commerce Solutions</h3>
-                                <p>Build scalable online stores with seamless shopping experiences and integrated business functionality.</p>
-                                <a href="service-details.php?service=e-commerce-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="service-card">
-                            <div class="service-card-thumb">
-                                <!-- <i class="flaticon-machine-learning-2"></i> -->
-                                 <img src="assets/images/service-icon-9.png" alt="">
-                            </div>
-                            <div class="service-card-body">
-                                <h3>UI/UX Design Solutions</h3>
-                                <p>Create engaging digital experiences through intuitive interfaces and user-focused design.</p>
-                                <a href="service-details.php?service=ui-ux-design-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-6 col-lg-4 pb-30">
-                        <div class="service-card">
-                            <div class="service-card-thumb">
-                                <!-- <i class="flaticon-machine-learning-2"></i> -->
-                                 <img src="assets/images/service-icon-10.png" alt="">
-                            </div>
-                            <div class="service-card-body">
-                                <h3>IT Consulting & Maintenance</h3>
-                                <p>Get expert technology guidance, proactive maintenance, and ongoing support for reliable operations.</p>
-                                <a href="service-details.php?service=it-consulting-maintenance" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
-                            </div>
-                        </div>
-                    </div>
-
+                    <div class="swiper-pagination"></div>
                 </div>
             </div>
         </section>
+        <script src="assets/js/home-services.js" defer></script>
+        <?php endif; ?>
         <!-- Service-section -->
 
         <!-- Trial-section -->

@@ -1,0 +1,60 @@
+# JJR TECH - Apache configuration
+# Works in the domain root and in a subfolder (e.g. localhost/jjr-tech/)
+
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+AddDefaultCharset UTF-8
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Force HTTPS on the live site: remove the # from the next 3 lines once SSL is installed
+    # RewriteCond %{HTTPS} !=on
+    # RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1) [NC]
+    # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+    # Block direct access to include files, JSON content and hidden files
+    RewriteRule ^(data|elements)(/|$) - [F,L,NC]
+    RewriteRule (^|/)\.(?!well-known/) - [F,L]
+
+    # Old .html links open the matching .php page
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} ^(.+)\.html$
+    RewriteCond %1.php -f
+    RewriteCond %{REQUEST_URI} ^(.+)\.html$
+    RewriteRule ^ %1.php [R=302,L]
+</IfModule>
+
+# Never serve backup, log or database files
+<FilesMatch "\.(bak|old|log|sql|ini|env|swp)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+<IfModule mod_deflate.c>
+    <IfModule mod_filter.c>
+        AddOutputFilterByType DEFLATE text/html text/css text/plain text/javascript application/javascript application/json image/svg+xml
+    </IfModule>
+</IfModule>
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/jpeg "access plus 1 month"
+    ExpiresByType image/png "access plus 1 month"
+    ExpiresByType image/webp "access plus 1 month"
+    ExpiresByType image/svg+xml "access plus 1 month"
+    ExpiresByType font/woff2 "access plus 1 month"
+    ExpiresByType font/woff "access plus 1 month"
+    ExpiresByType font/ttf "access plus 1 month"
+    # Short, so design changes show up quickly
+    ExpiresByType text/css "access plus 1 day"
+    ExpiresByType application/javascript "access plus 1 day"
+    ExpiresByType text/javascript "access plus 1 day"
+</IfModule>

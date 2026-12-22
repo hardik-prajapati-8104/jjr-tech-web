@@ -1942,7 +1942,7 @@ select.form-control {
 
 .header-bg-image {
   position: relative;
-  background: url(../images/homepage-three/bg.jpg) no-repeat right;
+  background: url(../images/homepage-three/home-slider-bg.jpg) no-repeat right;
   background-size: cover;
 }
 
@@ -2072,7 +2072,7 @@ select.form-control {
 }
 
 .section-to-header {
-  margin-top: -140px;
+  margin-top: -170px;
   position: relative;
   z-index: 11;
 }
@@ -7316,3 +7316,26 @@ select.form-control {
     font-size: 16px;
   }
 }
+/* Home - Our Services slider */
+.home-services .services-swiper { padding: 10px 12px 60px; margin: 0 -12px; }
+.services-swiper .swiper-slide { height: auto; }
+.services-swiper .service-card { height: 100%; background: #fff; isolation: isolate; box-shadow: 0 6px 24px rgba(32, 32, 32, .09); }
+.home-services .swiper-pagination { bottom: 8px; }
+.services-swiper .swiper-pagination-bullet { width: 10px; height: 10px; background: #0162f4; opacity: .25; transition: width .3s, opacity .3s; }
+.services-swiper .swiper-pagination-bullet-active { width: 30px; border-radius: 6px; opacity: 1; }
+.services-swiper .swiper-pagination-bullet:focus-visible { outline: 2px solid #0162f4; outline-offset: 3px; }
+
+/* Home - hero content slider */
+.home-hero .hero-swiper { margin: 0; padding-bottom: 46px; }
+.home-hero .hero-swiper .swiper-slide { height: auto; }
+.home-hero .swiper-slide > .header-content > * { transform: translateY(18px); transition: transform .6s ease; }
+.home-hero .swiper-slide-active > .header-content > * { transform: none; }
+.home-hero .swiper-slide-active > .header-content > p { transition-delay: .08s; }
+.home-hero .swiper-slide-active > .header-content > ul { transition-delay: .16s; }
+.home-hero .swiper-slide-active > .header-content > .button-group { transition-delay: .24s; }
+.home-hero .swiper-pagination { bottom: 4px; text-align: left; }
+.home-hero .swiper-pagination-bullet { width: 10px; height: 10px; background: #fff; opacity: .45; transition: width .3s, opacity .3s; }
+.home-hero .swiper-pagination-bullet-active { width: 32px; border-radius: 6px; opacity: 1; }
+.home-hero .swiper-pagination-bullet:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+@media (max-width: 991px) { .home-hero .swiper-pagination { text-align: center; } }
+@media (prefers-reduced-motion: reduce) { .home-hero .swiper-slide > .header-content > * { transform: none; transition: none; } }
