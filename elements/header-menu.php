@@ -31,7 +31,7 @@
                                 <ul class="topbar-list">
                                     <li>
                                         <i class="icofont-location-pin"></i>
-                                        <a href="contact.php">Office No. 102-17, Bin Dasmal Building, Al Goze industrial first, Al quoz, Dubai, United Arab Emirates.</a>
+                                        <a href="https://maps.app.goo.gl/1WuMPniYHKSU42q19">Office No. 102-17, Bin Dasmal Building, Al Goze industrial first, Al quoz, Dubai, United Arab Emirates.</a>
                                     </li>
                                     <!-- <li>
                                         JJR TECH – Building Digital Excellence
