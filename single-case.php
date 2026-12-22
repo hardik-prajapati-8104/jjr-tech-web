@@ -150,7 +150,7 @@
 
         <!-- Newsletter-section -->
         <section class="newsletter-section pt-min-100 pb-100 page-bg page-bg-2 page-bg-overlay">
-            <div class="container position-relative" data-cues="slideInUp" data-duration="800">
+            <div class="container position-relative" data-aos="fade-up" data-aos-duration="800">
                 <div class="section-title section-title-white">
                     <h2>Subscribe For Newsletter</h2>
                     <p>Subscribe to our newsletter & stay updated</p>

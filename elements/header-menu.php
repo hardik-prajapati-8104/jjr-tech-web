@@ -80,9 +80,6 @@
                                                 <a href="cases.php" class="nav-link<?= $isCurrentPage(['cases.php', 'single-case.php']) ? ' active' : '' ?>"<?= $isCurrentPage(['cases.php', 'single-case.php']) ? ' aria-current="page"' : '' ?>>Case Study</a>
                                             </li>
                                             <li class="nav-item">
-                                                <a href="testimonial.php" class="nav-link<?= $isCurrentPage(['testimonial.php']) ? ' active' : '' ?>"<?= $isCurrentPage(['testimonial.php']) ? ' aria-current="page"' : '' ?>>Testimonial</a>
-                                            </li>
-                                            <li class="nav-item">
                                                 <a href="careers.php" class="nav-link<?= $isCurrentPage(['careers.php']) ? ' active' : '' ?>"<?= $isCurrentPage(['careers.php']) ? ' aria-current="page"' : '' ?>>Careers</a>
                                             </li>
                                             <li class="nav-item">

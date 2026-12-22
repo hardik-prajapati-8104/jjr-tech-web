@@ -34,7 +34,7 @@
         <div class="feature-section pb-70 section-to-header">
             <div class="container">
                 <div class="container">
-                    <div class="row" data-cues="slideInUp" data-duration="800">
+                    <div class="row"  data-aos-duration="800">
 
                         <div class="col-md-6 col-lg-3 pb-30">
                             <div class="feature-card">
@@ -110,27 +110,31 @@
         <section class="about-section bg-off-white pt-100 pb-70">
             <div class="container">
                 <div class="row align-items-center">
-                    <div class="col-lg-6 pb-30" data-cues="slideInUp" data-duration="800">
-                        <div class="about-section-item about-item-image text-center">
-                            <img src="assets/images/feature-shape/feature-shape-1.png" alt="shape">
+                    <div class="col-lg-6 pb-30" data-aos="fade-up" data-aos-duration="800">
+                        <div class="about-section-item about-item-image">
+                            <div class="about-image-stack">
+                                <img src="assets/images/feature-shape/about-main.webp" alt="Our engineer working in a technology operations center" class="about-image-main" width="570" height="556">
+                                <img src="assets/images/feature-shape/about-team.webp" alt="Our team collaborating on a project" class="about-image-sub" width="310" height="310">
+                            </div>
                         </div>
                     </div>
-                    <div class="col-lg-6 pb-30" data-cues="slideInDown" data-duration="800">
+                    <div class="col-lg-6 pb-30" data-aos="fade-down" data-aos-duration="800">
                         <div class="about-section-item about-item-details">
                             <div class="section-title section-title-left text-start">
-                                <small>About Us</small>
-                                <h2>Mission Is To Bring The Power Of Ml To Every Business</h2>
+                                <small>About JJR TECH</small>
+                                <h2>Empowering Businesses Through Smart Technology & Innovation</h2>
                             </div>
                             <div class="about-content">
-                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                                <p>JJR TECH is a technology solutions company committed to helping businesses grow through innovative, reliable, and scalable digital solutions. We combine technical expertise with a business-focused approach to deliver solutions that simplify operations, improve efficiency, and support long-term success.</p>
+                                <p>Our team works closely with clients to understand their unique requirements and transform ideas into practical technology solutions that create lasting value.</p>
                                 <ul>
-                                    <li>Advance Advisory Team</li>
-                                    <li>Advance Quality Experts</li>
-                                    <li>Many variations of passages</li>
-                                    <li>High-Quality Results</li>
+                                    <li>Experienced Technology Professionals</li>
+                                    <li>Customized Business Solutions</li>
+                                    <li>Quality-Driven Development</li>
+                                    <li>Reliable Technical Support</li>
                                 </ul>
-                                <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni.</p>
-                                <a href="about-us.php" class="btn main-btn">About Us</a>
+                                <p>We believe technology should make business simpler, smarter, and more efficient. From IT infrastructure and software development to cloud computing, cybersecurity, and intelligent automation, JJR TECH delivers technology that moves your business forward.</p>
+                                <a href="about-us.php" class="btn main-btn">Discover More</a>
                             </div>
                         </div>
                     </div>
@@ -147,7 +151,7 @@
                     <h2>Technology Solutions Designed to Drive Business Excellence</h2>
                     <p>We deliver innovative, reliable, and scalable technology solutions that help businesses enhance productivity, simplify operations, and stay ahead in an evolving digital world.</p>
                 </div>
-                <div class="row" data-cues="slideInUp" data-duration="900">
+                <div class="row" data-aos="fade-up" data-aos-duration="900">
 
                     <div class="col-md-6 col-lg-4 pb-30">
                         <div class="service-card">
@@ -158,7 +162,7 @@
                             <div class="service-card-body">
                                 <h3>IT Infrastructure & Network Solutions</h3>
                                 <p>Reliable IT infrastructure and network solutions for secure, seamless, and efficient business operations.</p>
-                                <a href="service-robotic-animation.php" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                <a href="service-details.php?service=it-infrastructure-network-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -172,7 +176,7 @@
                             <div class="service-card-body">
                                 <h3>Web & Software Development</h3>
                                 <p>Custom websites, web applications, Mobile applications and software solutions tailored to your business requirements.</p>
-                                <a href="service-predictive-analytics.php" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                <a href="service-details.php?service=web-software-development" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -186,7 +190,7 @@
                             <div class="service-card-body">
                                 <h3>Cloud & Database Solutions</h3>
                                 <p>Secure cloud and database solutions built for scalability, reliability, and seamless data management.</p>
-                                <a href="service-deep-learning.php" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                <a href="service-details.php?service=cloud-database-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -200,7 +204,7 @@
                             <div class="service-card-body">
                                 <h3>Digital Platforms Support</h3>
                                 <p>Integrated digital solutions and reliable technical support for seamless business operations.</p>
-                                <a href="service-data-mining.php" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                <a href="service-details.php?service=digital-platforms-support" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -214,7 +218,7 @@
                             <div class="service-card-body">
                                 <h3>Cybersecurity Solutions</h3>
                                 <p>Protect business systems and sensitive data with advanced security strategies and threat prevention.</p>
-                                <a href="service-statistical-modeling.php" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                <a href="service-details.php?service=cybersecurity-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -228,7 +232,7 @@
                             <div class="service-card-body">
                                 <h3>Mobile App Development</h3>
                                 <p>Develop intuitive and high-performance mobile applications for Android and iOS platforms.</p>
-                                <a href="service-security-&-surveillance.php" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                <a href="service-details.php?service=mobile-app-development" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -242,7 +246,7 @@
                             <div class="service-card-body">
                                 <h3>AI & Intelligent Automation</h3>
                                 <p>Leverage intelligent technologies to automate workflows and improve business efficiency.</p>
-                                <a href="service-security-&-surveillance.php" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                <a href="service-details.php?service=ai-intelligent-automation" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -256,7 +260,7 @@
                             <div class="service-card-body">
                                 <h3>E-Commerce Solutions</h3>
                                 <p>Build scalable online stores with seamless shopping experiences and integrated business functionality.</p>
-                                <a href="service-security-&-surveillance.php" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                <a href="service-details.php?service=e-commerce-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -270,7 +274,7 @@
                             <div class="service-card-body">
                                 <h3>UI/UX Design Solutions</h3>
                                 <p>Create engaging digital experiences through intuitive interfaces and user-focused design.</p>
-                                <a href="service-security-&-surveillance.php" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                <a href="service-details.php?service=ui-ux-design-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -284,7 +288,7 @@
                             <div class="service-card-body">
                                 <h3>IT Consulting & Maintenance</h3>
                                 <p>Get expert technology guidance, proactive maintenance, and ongoing support for reliable operations.</p>
-                                <a href="service-security-&-surveillance.php" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                <a href="service-details.php?service=it-consulting-maintenance" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                             </div>
                         </div>
                     </div>
@@ -297,7 +301,7 @@
         <!-- Trial-section -->
         <section class="trial-section pt-min-100 pb-100 bg-main page-bg page-bg-1">
             <div class="container">
-                <div class="section-title section-title-lg section-title-white mb-0" data-cues="slideInUp" data-duration="900">
+                <div class="section-title section-title-lg section-title-white mb-0" data-aos="fade-up" data-aos-duration="900">
                     <h2>Ready to Transform Your Business with Technology?</h2>
                     <p>Partner with JJR Tech for innovative, reliable, and scalable technology solutions. Let's turn your ideas into powerful digital experiences and build a smarter future for your business.</p>
                     <a href="contact.php" class="btn main-btn main-btn-white main-btn-rounded-icon">Let's Get Started<span><i class="icofont-rounded-right"></i></span></a>
@@ -316,7 +320,7 @@
                 </div>
                 <div class="process-content">
                     <div class="process-content-line"></div>
-                    <div class="row justify-content-center" data-cues="slideInUp" data-duration="900">
+                    <div class="row justify-content-center" data-aos="fade-up" data-aos-duration="900">
 
                         <div class="col-sm-6 col-lg-4 pb-30">
                             <div class="process-item process-item-center border">
@@ -505,7 +509,7 @@
                     <h2>Explore the Latest in Technology & Digital Innovation</h2>
                     <p>Stay informed with expert insights, technology trends, and practical guidance on digital transformation, software development, cloud computing, and emerging technologies.</p>
                 </div>
-                <div class="row justify-content-center" data-cues="slideInUp" data-duration="900">
+                <div class="row justify-content-center" data-aos="fade-up" data-aos-duration="900">
                     
                     <div class="col-md-6 col-lg-4 pb-30">
                         <div class="blog-card">
@@ -563,7 +567,7 @@
 
         <!-- Newsletter-section -->
         <section class="newsletter-section pt-min-100 pb-100 page-bg page-bg-2 page-bg-overlay">
-            <div class="container position-relative" data-cues="slideInUp" data-duration="900">
+            <div class="container position-relative" data-aos="fade-up" data-aos-duration="900">
                 <div class="section-title section-title-lg section-title-white">
                     <h2>Stay Ahead with the Latest Technology Insights</h2>
                     <p>Subscribe to the JJR Tech newsletter for the latest technology trends, expert insights, digital innovations, and updates to help your business stay informed and future-ready.</p>

@@ -9,7 +9,7 @@
         <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
 
         <!--=== Title ===-->
-        <title>JJR TECH – Innovative Web & Digital Solutions</title>
+        <title><?= isset($pageTitle) ? htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') : 'JJR TECH – Innovative Web &amp; Digital Solutions' ?></title>
         <link rel="icon" href="assets/images/favicon.png" type="image/png" sizes="16x16">
 
         <!-- bootstrap css -->
@@ -23,8 +23,8 @@
         <link rel="stylesheet" href="assets/css/meanmenu.min.css"/>
         <!-- magnific popup css -->
         <link rel="stylesheet" href="assets/css/magnific-popup.min.css"/>
-        <!--=== scrollCue CSS ===-->
-        <link rel="stylesheet" href="assets/css/scrollCue.css"/>
+        <!--=== AOS CSS ===-->
+        <link rel="stylesheet" href="assets/css/aos.css"/>
         <!-- box icons css -->
         <link rel='stylesheet' href='assets/css/icofont.min.css'/>
         <!-- flat icon css -->

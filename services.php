@@ -9,7 +9,7 @@
                     <h1>Services</h1>
                     <nav aria-label="breadcrumb">
                         <ol class="breadcrumb">
-                          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                          <li class="breadcrumb-item"><a href="index.php">Home</a></li>
                           <li class="breadcrumb-item active" aria-current="page">Services</li>
                         </ol>
                     </nav>
@@ -19,222 +19,145 @@
         <!-- Header -->
 
         <!-- Service-section -->
-        <section class="service-section pt-100 pb-70">
+        <section class="service-section service-listing-section pt-100 pb-70" id="our-services">
             <div class="container">
                 <div class="section-title section-title-lg">
-                    <h2>Our Purpose Is To Deliver Excellence <br> In Service And Execution</h2>
-                    <p>Our purpose is to deliver excellence in service and execution Our purpose is to deliver excellence in service and Our purpose is to deliver excellence in service.</p>
+                    <small>Our Services</small>
+                    <h2>Technology Solutions Designed to Drive Business Excellence</h2>
+                    <p>We deliver innovative, reliable, and scalable technology solutions that help businesses enhance productivity, simplify operations, and stay ahead in an evolving digital world.</p>
                 </div>
-                <div class="row align-items-center justify-content-center" data-cues="slideInUp" data-duration="800">
-                    <div class="col-md-6 col-lg-4 pb-30">
+                <div class="row" id="serviceList" data-per-page="6" data-aos="fade-up" data-aos-duration="800">
+                    <div class="col-md-6 col-lg-4 pb-30 service-page-item">
                         <div class="service-card">
                             <div class="service-card-thumb">
-                                <i class="flaticon-automation"></i>
+                                 <img src="assets/images/service-icon-1.png" alt="Service icon" width="70" height="70">
                             </div>
                             <div class="service-card-body">
-                                <h3>Robotic Automation</h3>
-                                <p>Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin. Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin.</p>
-                                <a href="service-robotic-animation.html" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                <h3>IT Infrastructure & Network Solutions</h3>
+                                <p>Reliable IT infrastructure and network solutions for secure, seamless, and efficient business operations.</p>
+                                <a href="service-details.php?service=it-infrastructure-network-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                             </div>
                         </div>
                     </div>
-                    <div class="col-md-6 col-lg-4 pb-30">
+                    <div class="col-md-6 col-lg-4 pb-30 service-page-item">
                         <div class="service-card">
                             <div class="service-card-thumb">
-                                <i class="flaticon-predictive-chart"></i>
+                                 <img src="assets/images/service-icon-2.png" alt="Service icon" width="70" height="70">
                             </div>
                             <div class="service-card-body">
-                                <h3>Predictive Analytics</h3>
-                                <p>Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin. Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin.</p>
-                                <a href="service-predictive-analytics.html" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                <h3>Web & Software Development</h3>
+                                <p>Custom websites, web applications, Mobile applications and software solutions tailored to your business requirements.</p>
+                                <a href="service-details.php?service=web-software-development" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                             </div>
                         </div>
                     </div>
-                    <div class="col-md-6 col-lg-4 pb-30">
+                    <div class="col-md-6 col-lg-4 pb-30 service-page-item">
                         <div class="service-card">
                             <div class="service-card-thumb">
-                                <i class="flaticon-deep-learning"></i>
+                                 <img src="assets/images/service-icon-3.png" alt="Service icon" width="70" height="70">
                             </div>
                             <div class="service-card-body">
-                                <h3>Deep Learning</h3>
-                                <p>Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin. Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin.</p>
-                                <a href="service-deep-learning.html" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                <h3>Cloud & Database Solutions</h3>
+                                <p>Secure cloud and database solutions built for scalability, reliability, and seamless data management.</p>
+                                <a href="service-details.php?service=cloud-database-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                             </div>
                         </div>
                     </div>
-                    <div class="col-md-6 col-lg-4 pb-30">
+                    <div class="col-md-6 col-lg-4 pb-30 service-page-item">
                         <div class="service-card">
                             <div class="service-card-thumb">
-                                <i class="flaticon-data-mining"></i>
+                                 <img src="assets/images/service-icon-4.png" alt="Service icon" width="70" height="70">
                             </div>
                             <div class="service-card-body">
-                                <h3>Data Mining</h3>
-                                <p>Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin. Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin.</p>
-                                <a href="service-data-mining.html" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                <h3>Digital Platforms Support</h3>
+                                <p>Integrated digital solutions and reliable technical support for seamless business operations.</p>
+                                <a href="service-details.php?service=digital-platforms-support" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                             </div>
                         </div>
                     </div>
-                    <div class="col-md-6 col-lg-4 pb-30">
+                    <div class="col-md-6 col-lg-4 pb-30 service-page-item">
                         <div class="service-card">
                             <div class="service-card-thumb">
-                                <i class="flaticon-diagram"></i>
+                                 <img src="assets/images/service-icon-5.png" alt="Service icon" width="70" height="70">
                             </div>
                             <div class="service-card-body">
-                                <h3>Statistical Modeling</h3>
-                                <p>Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin. Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin.</p>
-                                <a href="service-statistical-modeling.html" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                <h3>Cybersecurity Solutions</h3>
+                                <p>Protect business systems and sensitive data with advanced security strategies and threat prevention.</p>
+                                <a href="service-details.php?service=cybersecurity-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                             </div>
                         </div>
                     </div>
-                    <div class="col-md-6 col-lg-4 pb-30">
+                    <div class="col-md-6 col-lg-4 pb-30 service-page-item">
                         <div class="service-card">
                             <div class="service-card-thumb">
-                                <i class="flaticon-machine-learning-2"></i>
+                                 <img src="assets/images/service-icon-6.png" alt="Service icon" width="70" height="70">
                             </div>
                             <div class="service-card-body">
-                                <h3>Security & Surveillance</h3>
-                                <p>Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin. Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin.</p>
-                                <a href="service-security-&-surveillance.html" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                <h3>Mobile App Development</h3>
+                                <p>Develop intuitive and high-performance mobile applications for Android and iOS platforms.</p>
+                                <a href="service-details.php?service=mobile-app-development" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 pb-30 service-page-item">
+                        <div class="service-card">
+                            <div class="service-card-thumb">
+                                 <img src="assets/images/service-icon-7.png" alt="Service icon" width="70" height="70">
+                            </div>
+                            <div class="service-card-body">
+                                <h3>AI & Intelligent Automation</h3>
+                                <p>Leverage intelligent technologies to automate workflows and improve business efficiency.</p>
+                                <a href="service-details.php?service=ai-intelligent-automation" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 pb-30 service-page-item">
+                        <div class="service-card">
+                            <div class="service-card-thumb">
+                                 <img src="assets/images/service-icon-8.png" alt="Service icon" width="70" height="70">
+                            </div>
+                            <div class="service-card-body">
+                                <h3>E-Commerce Solutions</h3>
+                                <p>Build scalable online stores with seamless shopping experiences and integrated business functionality.</p>
+                                <a href="service-details.php?service=e-commerce-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 pb-30 service-page-item">
+                        <div class="service-card">
+                            <div class="service-card-thumb">
+                                 <img src="assets/images/service-icon-9.png" alt="Service icon" width="70" height="70">
+                            </div>
+                            <div class="service-card-body">
+                                <h3>UI/UX Design Solutions</h3>
+                                <p>Create engaging digital experiences through intuitive interfaces and user-focused design.</p>
+                                <a href="service-details.php?service=ui-ux-design-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4 pb-30 service-page-item">
+                        <div class="service-card">
+                            <div class="service-card-thumb">
+                                 <img src="assets/images/service-icon-10.png" alt="Service icon" width="70" height="70">
+                            </div>
+                            <div class="service-card-body">
+                                <h3>IT Consulting & Maintenance</h3>
+                                <p>Get expert technology guidance, proactive maintenance, and ongoing support for reliable operations.</p>
+                                <a href="service-details.php?service=it-consulting-maintenance" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                             </div>
                         </div>
                     </div>
                 </div>
+                <nav class="service-pagination" aria-label="Services pagination">
+                    <ul class="pagination justify-content-center" id="servicePagination"></ul>
+                </nav>
             </div>
         </section>
         <!-- Service-section -->
 
-        <!-- Testimonial-section -->
-        <section class="testimonial-section p-tb-100 bg-off-white">
-            <div class="container">
-                <div class="section-title">
-                    <small>Testimonials</small>
-                    <h2>What Say Our Clients About Our Awesome Service</h2>
-                </div>
-                <div class="testimonial-carousel default-carousel owl-carousel owl-theme">
-                    <div class="item">
-                        <div class="testimonial-card">
-                            <div class="testimonial-card-body">
-                                <div class="testimonial-card-inner-header">
-                                    <h3>Deltabel</h3>
-                                    <div class="testimonial-quote">
-                                        <i class="icofont-quote-left"></i>
-                                    </div>
-                                </div>
-                                <p class="testimonial-para">Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin. Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin.</p>
-                                <ul class="review-star-list">
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                </ul>
-                            </div>
-                            <div class="testimonial-card-info">
-                                <div class="testimonial-card-info-thumb">
-                                    <img src="assets/images/testimonial-1.jpg" alt="testimonial">
-                                </div>
-                                <div class="testimonial-card-info-text">
-                                    <h3 class="testimonial-name">Johnson Mandel</h3>
-                                    <p class="testimonial-address">Los Angel</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="item">
-                        <div class="testimonial-card">
-                            <div class="testimonial-card-body">
-                                <div class="testimonial-card-inner-header">
-                                    <h3>Pentham CX</h3>
-                                    <div class="testimonial-quote">
-                                        <i class="icofont-quote-left"></i>
-                                    </div>
-                                </div>
-                                <p class="testimonial-para">Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin. Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin.</p>
-                                <ul class="review-star-list">
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                </ul>
-                            </div>
-                            <div class="testimonial-card-info">
-                                <div class="testimonial-card-info-thumb">
-                                    <img src="assets/images/testimonial-2.jpg" alt="testimonial">
-                                </div>
-                                <div class="testimonial-card-info-text">
-                                    <h3 class="testimonial-name">Bentham Rober</h3>
-                                    <p class="testimonial-address">Bremen</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="item">
-                        <div class="testimonial-card">
-                            <div class="testimonial-card-body">
-                                <div class="testimonial-card-inner-header">
-                                    <h3>Floradex  TL</h3>
-                                    <div class="testimonial-quote">
-                                        <i class="icofont-quote-left"></i>
-                                    </div>
-                                </div>
-                                <p class="testimonial-para">Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin. Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin.</p>
-                                <ul class="review-star-list">
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                </ul>
-                            </div>
-                            <div class="testimonial-card-info">
-                                <div class="testimonial-card-info-thumb">
-                                    <img src="assets/images/testimonial-3.jpg" alt="testimonial">
-                                </div>
-                                <div class="testimonial-card-info-text">
-                                    <h3 class="testimonial-name">Thomas Albin</h3>
-                                    <p class="testimonial-address">New York</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="item">
-                        <div class="testimonial-card">
-                            <div class="testimonial-card-body">
-                                <div class="testimonial-card-inner-header">
-                                    <h3>Fantabulous</h3>
-                                    <div class="testimonial-quote">
-                                        <i class="icofont-quote-left"></i>
-                                    </div>
-                                </div>
-                                <p class="testimonial-para">Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin. Proin gravida nibh vel velit auctor aliquet Aenean sollicitudin.</p>
-                                <ul class="review-star-list">
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                    <li class="starred"><i class="icofont-star"></i></li>
-                                </ul>
-                            </div>
-                            <div class="testimonial-card-info">
-                                <div class="testimonial-card-info-thumb">
-                                    <img src="assets/images/testimonial-4.jpg" alt="testimonial">
-                                </div>
-                                <div class="testimonial-card-info-text">
-                                    <h3 class="testimonial-name">John Doe</h3>
-                                    <p class="testimonial-address">Los Angel</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- Testimonial-section -->
-
         <!-- Newsletter-section -->
         <section class="newsletter-section pt-min-100 pb-100 page-bg page-bg-2 page-bg-overlay">
-            <div class="container position-relative" data-cues="slideInUp" data-duration="800">
+            <div class="container position-relative" data-aos="fade-up" data-aos-duration="800">
                 <div class="section-title section-title-white">
                     <h2>Subscribe For Newsletter</h2>
                     <p>Subscribe to our newsletter & stay updated</p>
@@ -249,6 +172,8 @@
             </div>
         </section>
         <!-- Newsletter-section -->
+    <script src="assets/js/service-pagination.js" defer></script>
+
     <?php
       include_once ('elements/footer.php')
     ?>

@@ -22,7 +22,13 @@
         <!-- Blog-section -->
         <section class="blog-section pt-100 pb-100">
             <div class="container">
-                <div class="row" data-cues="slideInUp" data-duration="800">
+                <div class="section-title section-title-lg">
+                    <small>Insights & Updates</small>
+                    <h2>Explore the Latest Technology Trends & Insights</h2>
+                    <p>Stay informed with expert insights, emerging technologies, and practical ideas shaping the digital world. Discover articles that help businesses innovate, adapt, and grow.</p>
+                </div>
+                <div class="row" data-aos="fade-up" data-aos-duration="800">
+
                     <div class="col-md-6 col-lg-4 pb-30">
                         <div class="blog-card">
                             <div class="blog-card-image">
@@ -31,20 +37,14 @@
                                 </a>
                             </div>
                             <div class="blog-card-text">
-                                <div class="blog-category">Technology</div>
-                                <h3><a href="single-blog.html">Is Machine Learning Right Going On A Good Way</a></h3>
-                                <div class="blog-card-entry">
-                                    <div class="blog-entry-thumb">
-                                        <img src="assets/images/blogs/blog-author-1.jpg" alt="author">
-                                    </div>
-                                    <div class="blog-entry-text">
-                                        <h4>By: <strong>David Joe</strong></h4>
-                                        <p>25 January 2026</p>
-                                    </div>
-                                </div>
+                                <div class="blog-category">Artificial Intelligence</div>
+                                <span class="ms-3">25 January 2026</span>
+                                <h3><a href="single-blog.html">Understanding AI & Machine Learning in Modern Business</a></h3>
+                                <p>Discover how AI and machine learning help businesses automate processes, improve decisions, and unlock new opportunities.</p>
                             </div>
                         </div>
                     </div>
+
                     <div class="col-md-6 col-lg-4 pb-30">
                         <div class="blog-card">
                             <div class="blog-card-image">
@@ -53,20 +53,14 @@
                                 </a>
                             </div>
                             <div class="blog-card-text">
-                                <div class="blog-category">Robot</div>
-                                <h3><a href="single-blog.html">The Current State Of Artificial Intelligence Infographic</a></h3>
-                                <div class="blog-card-entry">
-                                    <div class="blog-entry-thumb">
-                                        <img src="assets/images/blogs/blog-author-2.jpg" alt="author">
-                                    </div>
-                                    <div class="blog-entry-text">
-                                        <h4>By: <strong>Lona Rabisa</strong></h4>
-                                        <p>24 January 2026</p>
-                                    </div>
-                                </div>
+                                <div class="blog-category">AI Innovation</div>
+                                <span class="ms-3">24 January 2026</span>
+                                <h3><a href="single-blog.html">How AI Is Transforming the Future of Technology</a></h3>
+                                <p>Explore how intelligent systems are transforming industries through automation, predictive insights, and smarter solutions.</p>
                             </div>
                         </div>
                     </div>
+
                     <div class="col-md-6 col-lg-4 pb-30">
                         <div class="blog-card">
                             <div class="blog-card-image">
@@ -75,20 +69,14 @@
                                 </a>
                             </div>
                             <div class="blog-card-text">
-                                <div class="blog-category">Machine</div>
-                                <h3><a href="single-blog.html">Our Company As A Global Leader In Big Data</a></h3>
-                                <div class="blog-card-entry">
-                                    <div class="blog-entry-thumb">
-                                        <img src="assets/images/blogs/blog-author-3.jpg" alt="author">
-                                    </div>
-                                    <div class="blog-entry-text">
-                                        <h4>By: <strong>Richard Jac</strong></h4>
-                                        <p>23 January 2026</p>
-                                    </div>
-                                </div>
+                                <div class="blog-category">Data Analytics</div>
+                                <span class="ms-3">23 January 2026</span>
+                                <h3><a href="single-blog.html">The Power of Data Analytics in Business Growth</a></h3>
+                                <p>Learn how businesses use data analytics to identify trends, understand customers, and make informed decisions.</p>
                             </div>
                         </div>
                     </div>
+                    
                     <div class="col-md-6 col-lg-4 pb-30">
                         <div class="blog-card">
                             <div class="blog-card-image">
@@ -97,20 +85,15 @@
                                 </a>
                             </div>
                             <div class="blog-card-text">
-                                <div class="blog-category">Machine</div>
-                                <h3><a href="single-blog.html">New Ml Technology Used For New Drone</a></h3>
-                                <div class="blog-card-entry">
-                                    <div class="blog-entry-thumb">
-                                        <img src="assets/images/blogs/blog-author-2.jpg" alt="author">
-                                    </div>
-                                    <div class="blog-entry-text">
-                                        <h4>By: <strong>Lona Rabisa</strong></h4>
-                                        <p>22 January 2026</p>
-                                    </div>
-                                </div>
+                                <div class="blog-category">Automation</div>
+                                <span class="ms-3">22 January 2026</span>
+                                <h3><a href="single-blog.html">Smart Automation: Improving Business Efficiency</a></h3>
+                                <p>Discover how intelligent automation reduces repetitive tasks, saves time, and improves operational productivity.</p>
+                               
                             </div>
                         </div>
                     </div>
+
                     <div class="col-md-6 col-lg-4 pb-30">
                         <div class="blog-card">
                             <div class="blog-card-image">
@@ -119,20 +102,15 @@
                                 </a>
                             </div>
                             <div class="blog-card-text">
-                                <div class="blog-category">Machine</div>
-                                <h3><a href="single-blog.html">Machine Learning Are Greatly Used For Data Mining</a></h3>
-                                <div class="blog-card-entry">
-                                    <div class="blog-entry-thumb">
-                                        <img src="assets/images/blogs/blog-author-3.jpg" alt="author">
-                                    </div>
-                                    <div class="blog-entry-text">
-                                        <h4>By: <strong>Richard Jac</strong></h4>
-                                        <p>21 January 2026</p>
-                                    </div>
-                                </div>
+                                <div class="blog-category">Cloud Technology</div>
+                                <span ms-3>21 January 2026</span>
+                                <h3><a href="single-blog.html">Cloud Computing and the Future of Digital Infrastructure</a></h3>
+                                <p>Understand how cloud solutions help businesses achieve flexibility, scalability, and secure data management.</p>
+                               
                             </div>
                         </div>
                     </div>
+
                     <div class="col-md-6 col-lg-4 pb-30">
                         <div class="blog-card">
                             <div class="blog-card-image">
@@ -141,20 +119,15 @@
                                 </a>
                             </div>
                             <div class="blog-card-text">
-                                <div class="blog-category">Machine</div>
-                                <h3><a href="single-blog.html">Robot Exhibition In New Central Park Zone</a></h3>
-                                <div class="blog-card-entry">
-                                    <div class="blog-entry-thumb">
-                                        <img src="assets/images/blogs/blog-author-1.jpg" alt="author">
-                                    </div>
-                                    <div class="blog-entry-text">
-                                        <h4>By: <strong>David Joe</strong></h4>
-                                        <p>20 January 2026</p>
-                                    </div>
-                                </div>
+                                <div class="blog-category">Future Technology</div>
+                                <span class="ms-3">20 January 2026</span>
+                                <h3><a href="single-blog.html">The Rise of Intelligent Technology in Everyday Business</a></h3>
+                                <p>Explore how emerging technologies are reshaping customer experiences, business operations, and digital innovation.</p>
+                                
                             </div>
                         </div>
                     </div>
+
                     <div class="col-md-6 col-lg-4 pb-30">
                         <div class="blog-card">
                             <div class="blog-card-image">
@@ -163,20 +136,15 @@
                                 </a>
                             </div>
                             <div class="blog-card-text">
-                                <div class="blog-category">Technology</div>
-                                <h3><a href="single-blog.html">Machine Learning Helping In Storing Data</a></h3>
-                                <div class="blog-card-entry">
-                                    <div class="blog-entry-thumb">
-                                        <img src="assets/images/blogs/blog-author-1.jpg" alt="author">
-                                    </div>
-                                    <div class="blog-entry-text">
-                                        <h4>By: <strong>David Joe</strong></h4>
-                                        <p>19 January 2026</p>
-                                    </div>
-                                </div>
+                                <div class="blog-category">Cybersecurity</div>
+                                <span class="ms-3">19 January 2026</span>
+                                <h3><a href="single-blog.html">Cybersecurity Best Practices to Protect Your Business</a></h3>
+                                <p>Learn essential security practices to protect business data, prevent cyber threats, and maintain a secure digital environment.</p>
+                                
                             </div>
                         </div>
                     </div>
+
                     <div class="col-md-6 col-lg-4 pb-30">
                         <div class="blog-card">
                             <div class="blog-card-image">
@@ -185,20 +153,15 @@
                                 </a>
                             </div>
                             <div class="blog-card-text">
-                                <div class="blog-category">Robot</div>
-                                <h3><a href="single-blog.html">Ml Is Using In Every Sector Of Modern Technology</a></h3>
-                                <div class="blog-card-entry">
-                                    <div class="blog-entry-thumb">
-                                        <img src="assets/images/blogs/blog-author-2.jpg" alt="author">
-                                    </div>
-                                    <div class="blog-entry-text">
-                                        <h4>By: <strong>Lona Rabisa</strong></h4>
-                                        <p>18 January 2026</p>
-                                    </div>
-                                </div>
+                                <div class="blog-category">Software Development</div>
+                                <span class="ms-3">18 January 2026</span>
+                                <h3><a href="single-blog.html">Custom Software Development for Growing Businesses</a></h3>
+                                <p>Discover how customized software solutions streamline workflows, improve productivity, and support changing business requirements.</p>
+                               
                             </div>
                         </div>
                     </div>
+
                     <div class="col-md-6 col-lg-4 pb-30 offset-md-3 offset-lg-0">
                         <div class="blog-card">
                             <div class="blog-card-image">
@@ -207,17 +170,11 @@
                                 </a>
                             </div>
                             <div class="blog-card-text">
-                                <div class="blog-category">Machine</div>
-                                <h3><a href="single-blog.html">Global Leader In Big Data Leading Our Company</a></h3>
-                                <div class="blog-card-entry">
-                                    <div class="blog-entry-thumb">
-                                        <img src="assets/images/blogs/blog-author-3.jpg" alt="author">
-                                    </div>
-                                    <div class="blog-entry-text">
-                                        <h4>By: <strong>Richard Jac</strong></h4>
-                                        <p>17 January 2026</p>
-                                    </div>
-                                </div>
+                                <div class="blog-category">Mobile Technology</div>
+                                <span class="ms-3">17 January 2026</span>
+                                <h3><a href="single-blog.html">Mobile App : Connecting Businesses with Customers</a></h3>
+                                <p>Explore how modern mobile applications enhance customer engagement, simplify services, and create better digital experiences.</p>
+                                
                             </div>
                         </div>
                     </div>
@@ -257,7 +214,7 @@
 
         <!-- Newsletter-section -->
         <section class="newsletter-section pt-min-100 pb-100 page-bg page-bg-2 page-bg-overlay">
-            <div class="container position-relative" data-cues="slideInUp" data-duration="800">
+            <div class="container position-relative" data-aos="fade-up" data-aos-duration="800">
                 <div class="section-title section-title-white">
                     <h2>Subscribe For Newsletter</h2>
                     <p>Subscribe to our newsletter & stay updated</p>

@@ -10,7 +10,7 @@
             </div>
             <div class="footer-upper pt-100 pb-80 position-relative">
                 <div class="container">
-                    <div class="row" data-cues="slideInUp" data-duration="800">
+                    <div class="row" data-aos="fade-up" data-aos-duration="800">
                         <div class="col-sm-12 col-md-6 col-lg-3">
                             <div class="footer-content-item">
                                 <div class="footer-logo">
@@ -57,12 +57,12 @@
                                     <h3>Services</h3>
                                 </div>
                                 <ul class="footer-details footer-list">
-                                    <li><a href="service-robotic-animation.php">IT Infrastructure & Networking</a></li>
-                                    <li><a href="service-predictive-analytics.php">Web & Software Development</a></li>
-                                    <li><a href="service-deep-learning.php">Cloud & Database Solutions</a></li>
-                                    <li><a href="service-statistical-modeling.php">Digital Platforms & Support</a></li>
-                                    <li><a href="service-data-mining.php">Cybersecurity Solutions</a></li>
-                                    <li><a href="service-security-&-surveillance.php">IT Consulting & Maintenance</a></li>
+                                    <li><a href="service-details.php?service=it-infrastructure-network-solutions">IT Infrastructure & Networking</a></li>
+                                    <li><a href="service-details.php?service=web-software-development">Web & Software Development</a></li>
+                                    <li><a href="service-details.php?service=cloud-database-solutions">Cloud & Database Solutions</a></li>
+                                    <li><a href="service-details.php?service=digital-platforms-support">Digital Platforms & Support</a></li>
+                                    <li><a href="service-details.php?service=cybersecurity-solutions">Cybersecurity Solutions</a></li>
+                                    <li><a href="service-details.php?service=it-consulting-maintenance">IT Consulting & Maintenance</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -121,14 +121,16 @@
 
                 const serviceDropdown = document.getElementById('service');
 
-                new Choices(serviceDropdown, {
-                    searchEnabled: false,
-                    itemSelectText: '',
-                    shouldSort: false,
-                    allowHTML: false,
-                    placeholder: true,
-                    placeholderValue: 'Select Your Service*'
-                });
+                if (serviceDropdown && typeof Choices !== 'undefined') {
+                    new Choices(serviceDropdown, {
+                        searchEnabled: false,
+                        itemSelectText: '',
+                        shouldSort: false,
+                        allowHTML: false,
+                        placeholder: true,
+                        placeholderValue: 'Select Your Service*'
+                    });
+                }
 
             });
         </script>
@@ -139,43 +141,54 @@
         <script>
         document.addEventListener("DOMContentLoaded", function () {
 
-            const phoneInput = document.querySelector("#phone");
-            const contactForm = document.querySelector("#contactForm");
+            if (typeof window.intlTelInput !== "function") { return; }
 
-            const iti = window.intlTelInput(phoneInput, {
-                initialCountry: "in",
-                separateDialCode: true,
-                countryOrder: ["in", "us", "gb"],
-                countrySearch: true,
-                nationalMode: false,
-                formatOnDisplay: true,
-                loadUtils: () => import(
-                    "https://cdn.jsdelivr.net/npm/intl-tel-input@25.2.1/build/js/utils.js"
-                )
-            });
+            document.querySelectorAll('input[type="tel"]').forEach(function (phoneInput) {
 
-            // Validate phone number
-            contactForm.addEventListener("submit", function (e) {
+                const phoneForm = phoneInput.closest("form");
 
-                if (!iti.isValidNumber()) {
-                    e.preventDefault();
+                const iti = window.intlTelInput(phoneInput, {
+                    initialCountry: "in",
+                    separateDialCode: true,
+                    countryOrder: ["in", "us", "gb"],
+                    countrySearch: true,
+                    nationalMode: false,
+                    formatOnDisplay: true,
+                    loadUtils: () => import(
+                        "https://cdn.jsdelivr.net/npm/intl-tel-input@25.2.1/build/js/utils.js"
+                    )
+                });
 
-                    phoneInput.setCustomValidity("Please enter a valid phone number.");
-                    phoneInput.reportValidity();
-                    phoneInput.focus();
+                // Make the instance available to page scripts (e.g. career form)
+                phoneInput._iti = iti;
 
-                    return false;
-                }
+                phoneInput.addEventListener("input", function () {
+                    phoneInput.setCustomValidity("");
+                });
 
-                phoneInput.setCustomValidity("");
+                // Forms that handle phone validation themselves opt out
+                if (!phoneForm || phoneForm.hasAttribute("data-custom-phone")) { return; }
 
-                // Submit complete international number
-                phoneInput.value = iti.getNumber();
+                // Validate phone number
+                phoneForm.addEventListener("submit", function (e) {
 
-            });
+                    if (!iti.isValidNumber()) {
+                        e.preventDefault();
 
-            phoneInput.addEventListener("input", function () {
-                phoneInput.setCustomValidity("");
+                        phoneInput.setCustomValidity("Please enter a valid phone number.");
+                        phoneInput.reportValidity();
+                        phoneInput.focus();
+
+                        return false;
+                    }
+
+                    phoneInput.setCustomValidity("");
+
+                    // Submit complete international number
+                    phoneInput.value = iti.getNumber();
+
+                });
+
             });
 
         });
@@ -185,10 +198,8 @@
         <script src="assets/js/jquery.min.js"></script>
         <!--=== Bootstrap bundle min JS ===-->
         <script src="assets/js/bootstrap.bundle.min.js"></script>
-        <!-- scrollCue js -->
-        <script src="assets/js/scrollCue.min.js"></script>
-        <!-- scrollCue js -->
-        <script src="assets/js/scrollCue.min.js"></script>
+        <!-- AOS js -->
+        <script src="assets/js/aos.js"></script>
         <!-- magnific popup js -->
         <script src="assets/js/jquery.magnific-popup.min.js"></script>
         <!-- owl carousel js -->

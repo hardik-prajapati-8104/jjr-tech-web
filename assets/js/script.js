@@ -296,8 +296,19 @@ jQuery(function ($) {
         $(".side-modal").removeClass("side-modal-show");
     })
     
-    // scrollCue
-    scrollCue.init();
+    // AOS (Animate On Scroll)
+    AOS.init({
+        duration: 800,
+        easing: 'ease-out-cubic',
+        once: true,
+        offset: 0,
+        delay: 0,
+        startEvent: 'DOMContentLoaded'
+    });
+    // Recalculate positions after images/fonts load so content is revealed correctly
+    $(window).on('load', function () {
+        AOS.refreshHard();
+    });
 
     // Subscribe form
     $("#contactForm, .newsletter-form").validator().on("submit", function(event) {
