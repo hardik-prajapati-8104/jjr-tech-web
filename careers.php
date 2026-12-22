@@ -159,7 +159,12 @@
                         <div class="career-form-card">
                             <h3>Application Form</h3>
                             <p class="career-form-note">Fields marked with * are required.</p>
-                            <form class="career-form" id="careerForm" method="post" enctype="multipart/form-data" action="assets/php/career-process.php" data-custom-phone novalidate>
+                            <form class="career-form"
+                                id="careerForm"
+                                method="POST"
+                                enctype="multipart/form-data"
+                                action="assets/php/career-process.php"
+                                data-custom-phone>
                                 <div class="row">
                                     <div class="col-md-3 form-group mb-20">
                                         <label for="careerName">Full Name*</label>
@@ -244,8 +249,19 @@
                                     <div class="col-12">
                                         <!-- Honeypot (leave empty) -->
                                         <input type="text" name="website" class="career-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-                                        <button type="submit" class="btn main-btn career-submit" id="careerSubmit">Submit Application <i class="icofont-rounded-right"></i></button>
-                                        <div class="career-form-msg" id="careerMsg" role="alert" aria-live="polite"></div>
+                                        <button type="submit"
+                                                class="btn main-btn career-submit"
+                                                id="careerSubmit">
+
+                                            Submit Application
+                                            <i class="icofont-rounded-right"></i>
+
+                                        </button>
+
+                                        <div class="career-form-msg"
+                                            id="careerMsg"
+                                            role="alert"
+                                            aria-live="polite"></div>
                                     </div>
                                 </div>
                             </form>

@@ -110,87 +110,192 @@
                                     <h2>Let's Get In Touch!</h2>
                                     <p>Proin gravida nibh vel velit auctor aliquet. Aenean sollicitudin, lorem quis bibendum auctor, nisi elit</p>
                                 </div>
-                           
-                                <form class="contact-form" id="contactForm">
+                                                  
+                                <form class="contact-form" id="contactForm" method="POST" action="contact-submit.php" novalidate>
 
                                     <!-- Name & Email -->
                                     <div class="row">
+
                                         <div class="col-md-6 form-group mb-20">
                                             <input type="text" name="name" id="name"
                                                 class="form-control"
-                                                placeholder="Your Name*" required>
+                                                placeholder="Your Name*"
+                                                maxlength="100"
+                                                autocomplete="name"
+                                                required>
                                         </div>
 
                                         <div class="col-md-6 form-group mb-20">
                                             <input type="email" name="email" id="email"
                                                 class="form-control"
-                                                placeholder="Your Email*" required>
+                                                placeholder="Your Email*"
+                                                maxlength="254"
+                                                autocomplete="email"
+                                                required>
                                         </div>
+
                                     </div>
 
                                     <!-- Service Dropdown -->
-                                    
                                     <div class="form-group mb-20">
-                                        <select name="service" id="service" class="form-control" required>
-                                            <option value="" selected>Select Your Service*</option>
-                                            <option value="Web Design & Development">Web Design & Development</option>
-                                            <option value="Mobile App Development">Mobile App Development</option>
-                                            <option value="Software Development">Software Development</option>
-                                            <option value="E-Commerce Development">E-Commerce Development</option>
-                                            <option value="UI/UX Design">UI/UX Design</option>
-                                            <option value="Digital Marketing">Digital Marketing</option>
-                                            <option value="SEO Services">SEO Services</option>
-                                            <option value="IT Consulting & Maintenance">IT Consulting & Maintenance</option>
-                                            <option value="Other Services">Other Services</option>
+
+                                        <select name="service" id="service"
+                                                class="form-control" required>
+
+                                            <option value="" selected disabled>
+                                                Select Your Service*
+                                            </option>
+
+                                            <option value="Web Design & Development">
+                                                Web Design & Development
+                                            </option>
+
+                                            <option value="Mobile App Development">
+                                                Mobile App Development
+                                            </option>
+
+                                            <option value="Software Development">
+                                                Software Development
+                                            </option>
+
+                                            <option value="E-Commerce Development">
+                                                E-Commerce Development
+                                            </option>
+
+                                            <option value="UI/UX Design">
+                                                UI/UX Design
+                                            </option>
+
+                                            <option value="Digital Marketing">
+                                                Digital Marketing
+                                            </option>
+
+                                            <option value="SEO Services">
+                                                SEO Services
+                                            </option>
+
+                                            <option value="IT Consulting & Maintenance">
+                                                IT Consulting & Maintenance
+                                            </option>
+
+                                            <option value="Other Services">
+                                                Other Services
+                                            </option>
+
                                         </select>
+
                                     </div>
 
-
-                                    <!-- Phone --> 
+                                    <!-- Phone -->
                                     <div class="form-group mb-20 phone-group">
-                                        <input type="tel"
-                                            name="phone"
-                                            id="phone"
+
+                                        <input type="tel" name="phone" id="phone"
                                             class="form-control"
                                             placeholder="Your Phone*"
+                                            maxlength="25"
+                                            autocomplete="tel"
                                             required>
-                                    </div>
 
+                                    </div>
 
                                     <!-- Subject -->
                                     <div class="form-group mb-20">
+
                                         <input type="text" name="subject" id="subject"
                                             class="form-control"
-                                            placeholder="Your Subject*" required>
+                                            placeholder="Your Subject*"
+                                            maxlength="200"
+                                            required>
+
                                     </div>
 
                                     <!-- Message -->
                                     <div class="form-group mb-20">
+
                                         <textarea name="message" id="message"
                                             class="form-control" rows="4"
-                                            placeholder="Tell Us About Your Project*" required></textarea>
+                                            placeholder="Tell Us About Your Project*"
+                                            maxlength="10000"
+                                            required></textarea>
+
                                     </div>
 
                                     <!-- Terms & Conditions -->
                                     <div class="input-checkbox mb-20">
-                                        <input type="checkbox" id="contact1" required>
+
+                                        <input type="checkbox"
+                                            name="terms"
+                                            value="Yes"
+                                            id="contact1"
+                                            required>
+
                                         <label for="contact1">
                                             I agree to the
                                             <a href="terms-of-service.html">Terms of Service</a>
                                             and
                                             <a href="privacy-policy">Privacy Policy</a>
                                         </label>
+
                                     </div>
 
-                                    <!-- Submit CTA -->
+                                    <!-- Spam Protection -->
+                                    <div style="position:absolute;left:-9999px;"
+                                        aria-hidden="true">
+
+                                        <input type="text" name="website"
+                                            tabindex="-1" autocomplete="off">
+
+                                    </div>
+                                    
                                     <div class="form-button">
-                                        <a href="javascript:void(0);" class="btn main-btn full-width"
-                                        onclick="document.getElementById('contactForm').requestSubmit();">
-                                            Get In Touch <i class="fas fa-arrow-right ms-2"></i>
+
+                                        <a href="javascript:void(0);"
+                                        class="btn main-btn full-width"
+                                        id="contactSubmit">
+
+                                            Get In Touch
+                                            <i class="fas fa-arrow-right ms-2"></i>
+
                                         </a>
+
                                         <div id="msgSubmit"></div>
                                         <div class="clearfix"></div>
+
                                     </div>
+
+                                    <script>
+                                        document.addEventListener("DOMContentLoaded", function () {
+
+                                            const form = document.getElementById("contactForm");
+                                            const submitBtn = document.getElementById("contactSubmit");
+
+                                            submitBtn.addEventListener("click", function (e) {
+
+                                                e.preventDefault();
+
+                                                // Validate all required fields
+                                                if (!form.checkValidity()) {
+                                                    form.reportValidity();
+                                                    return;
+                                                }
+
+                                                // Prevent multiple submissions
+                                                submitBtn.style.pointerEvents = "none";
+                                                submitBtn.style.opacity = "0.7";
+
+                                                // Change button text
+                                                submitBtn.innerHTML = 'Sending...';
+
+                                                // Submit directly to PHP
+                                                // Bypasses old AJAX submit handlers
+                                                HTMLFormElement.prototype.submit.call(form);
+
+                                            });
+
+                                        });
+                                    </script>
+
+
 
                                 </form>
 
