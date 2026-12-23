@@ -7,6 +7,15 @@ AddDefaultCharset UTF-8
 
 <IfModule mod_rewrite.c>
     RewriteEngine On
+    
+    # 1. Redirect external .php requests to extensionless URLs
+    RewriteCond %{THE_REQUEST} \s/+(.+?)\.php[\s?] [NC]
+    RewriteRule ^ /%1 [R=301,NE,L]
+
+    # 2. Internally map extensionless URLs to .php files
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}\.php -f
+    RewriteRule ^([^\.]+)$ $1.php [NC,L]
 
     # Force HTTPS on the live site: remove the # from the next 3 lines once SSL is installed
     # RewriteCond %{HTTPS} !=on
