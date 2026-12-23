@@ -58,7 +58,7 @@
                                 </div>
                                 <div class="contact-info-body">
                                     <p>
-                                        <a href="tel:+971 0000000000">+971 0000000000</a>
+                                        <a href="tel:+971522877801">+971 52287 7801</a>
                                     </p>
                                     <p>Mon - Fri: 09.00 to 6.00</p>
                                 </div>

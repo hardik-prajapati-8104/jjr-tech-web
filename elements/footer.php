@@ -75,7 +75,7 @@
                                     <div class="footer-address-item">
                                         <div class="footer-address-text">
                                             <h4>Phone:</h4>
-                                            <p><a href="tel:+971000000000">+971 000000000</a></p>
+                                            <p><a href="tel:+971522877801">+971 52287 7801</a></p>
                                         </div>
                                     </div>
                                     <div class="footer-address-item">

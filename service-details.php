@@ -152,7 +152,7 @@ include_once 'elements/header.php';
                                 <span class="service-side-cta-shape"></span>
                                 <h3>Need This Service?</h3>
                                 <p>Talk to our experts and get a tailored solution for your business.</p>
-                                <a href="tel:+971 0000000000"><i class="icofont-phone"></i> +971 0000000000</a>
+                                <a href="tel:+971522877801"><i class="icofont-phone"></i> +971 52287 7801</a>
                                 <a href="mailto:support@jjrtech.io"><i class="icofont-email"></i> support@jjrtech.io</a>
                                 <a href="contact.php" class="service-detail-btn">Contact Us <i class="icofont-rounded-right"></i></a>
                             </div>

@@ -96,7 +96,7 @@
                     <p>If you have questions, concerns, or requests regarding this Privacy Policy or the handling of your personal information, please contact us:</p>
                     <ul>
                         <li><b>Email:</b> support@jjrtech.io</li>
-                        <li><b>Phone: </b>+971 000000000</li>
+                        <li><b>Phone: </b><a href="tel:+971522877801" class="text-dark">+971 52287 7801</a></li>
                         <li><b>Website: </b> https://www.jjrtech.io</li>
                     </ul>
                     <p>We will make reasonable efforts to review and respond to privacy-related inquiries in a timely manner.</p>

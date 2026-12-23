@@ -156,7 +156,7 @@
                     <p>If you have questions, concerns, or require clarification regarding these Terms & Conditions, please contact our team:</p>
                     <ul>
                         <li><b>Email:</b> support@jjrtech.io</li>
-                        <li><b>Phone:</b> +971 000000000</li>
+                        <li><b>Phone:</b> <a href="tel:+971522877801" class="text-dark">+971 52287 7801</a></li>
                         <li><b>Website:</b> https://www.jjrtech.io</li>
                     </ul>
                     <p>Our team will make reasonable efforts to review and respond to your inquiries.</p>
