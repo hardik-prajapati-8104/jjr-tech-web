@@ -99,7 +99,7 @@
             <div class="footer-lower bg-blue position-relative">
                 <div class="container">
                     <div class="footer-copyright-text footer-copyright-text-white">
-                        <p>© Copyright 2026. All Rights Reserved By <a href="javascript:void(0);" target="_blank"> JJR Tech</a></p>
+                        <p>© Copyright 2026. All Rights Reserved By <a href="index.php" target="_blank"> JJR Tech</a></p>
                     </div>
                 </div>
             </div>

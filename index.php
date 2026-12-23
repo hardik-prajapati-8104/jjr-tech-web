@@ -88,7 +88,7 @@
                                 </div>
                                 <div class="feature-card-body">
                                     <p>Reliable IT infrastructure and network solutions for secure and efficient business operations.</p>
-                                    <a href="service-robotic-animation.php" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                    <a href="service-details.php?service=it-infrastructure-network-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -104,7 +104,7 @@
                                 </div>
                                 <div class="feature-card-body">
                                     <p>Custom websites, web applications, and software solutions built around your business requirements.</p>
-                                    <a href="service-robotic-animation.php" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                    <a href="service-details.php?service=web-software-development" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -120,7 +120,7 @@
                                 </div>
                                 <div class="feature-card-body">
                                     <p>Secure cloud and database solutions built for scalability and seamless data management.</p>
-                                    <a href="service-robotic-animation.php" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                    <a href="service-details.php?service=cloud-database-solutions" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -136,7 +136,7 @@
                                 </div>
                                 <div class="feature-card-body">
                                     <p>Integrated digital solutions and reliable technical support for seamless business operations.</p>
-                                    <a href="service-robotic-animation.php" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
+                                    <a href="service-details.php?service=digital-platforms-support" class="redirect-link">Discover More <i class="icofont-rounded-right"></i></a>
                                 </div>
                             </div>
                         </div>
